@@ -1,4 +1,4 @@
-name: РћР±РЅРѕРІР»РµРЅРёРµ РґР°РЅРЅС‹С… KASE
+name: KASE data update
 on:
   workflow_dispatch: {}
   schedule:
@@ -24,18 +24,18 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4 websockets
       - run: python scripts/update_data.py
-      - name: РЎС‚Р°РєР°РЅ Р·Р°СЏРІРѕРє Freedom (С‚РѕР»СЊРєРѕ С‡С‚РµРЅРёРµ)
+      - name: Freedom order book (read only)
         continue-on-error: true
         env:
           FB_PUBLIC_KEY: ${{ secrets.FB_PUBLIC_KEY }}
           FB_PRIVATE_KEY: ${{ secrets.FB_PRIVATE_KEY }}
         run: python scripts/fetch_orderbook.py
-      - name: РљРѕРјРјРёС‚ data.json
+      - name: Commit data.json
         run: |
           git config user.name "kase-bot"
           git config user.email "kase-bot@users.noreply.github.com"
           git add data.json
-          git diff --cached --quiet || (git commit -m "РћР±РЅРѕРІР»РµРЅРёРµ РґР°РЅРЅС‹С… KASE" && git push)
+          git diff --cached --quiet || (git commit -m "KASE data update" && git pull --rebase -X theirs origin main && git push)
   deploy:
     needs: update
     if: ${{ !cancelled() && (needs.update.result == 'success' || needs.update.result == 'skipped') }}
