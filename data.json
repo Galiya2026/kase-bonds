@@ -1,7 +1,7 @@
 {
  "demo": false,
  "source": "kase.kz",
- "updatedAt": "2026-12-10T07:43:54Z",
+ "updatedAt": "2026-12-10T08:06:25Z",
  "companies": [
   {
    "id": "snsi",
@@ -179,7 +179,7 @@
       "p": 101,
       "rows": 4,
       "top": 500,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -257,7 +257,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -400,7 +400,7 @@
       "p": 100.7,
       "rows": 8,
       "top": 200,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -434,7 +434,7 @@
       "p": 100,
       "rows": 11,
       "top": 50000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -556,7 +556,7 @@
       "p": 99.9,
       "rows": 16,
       "top": 2525,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -618,17 +618,17 @@
      "ticker": "MFSTb1",
      "isin": "KZ2P00016561",
      "currency": "KZT",
-     "ytm": 24.48,
-     "ytmKase": 24.48,
-     "price": 100.0,
+     "ytm": 19.05,
+     "ytmKase": 19.05,
+     "price": 101.0,
      "coupon": 24.5,
      "couponFreq": "",
      "maturity": "18.02.2027",
      "termMonths": 2,
      "liquidity": {
       "level": "high",
-      "trades": 7,
-      "volume": 0.003,
+      "trades": 8,
+      "volume": 0.006,
       "marketMaker": false
      },
      "bid": {
@@ -637,7 +637,7 @@
      "ask": {
       "price": 98.003
      },
-     "asOf": "2026-12-10T12:30:43",
+     "asOf": "2026-12-10T12:50:10",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSTb1"
     },
     {
@@ -844,7 +844,7 @@
       "p": 101,
       "rows": 10,
       "top": 1008,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -921,7 +921,7 @@
       "p": null,
       "rows": 6,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -1447,7 +1447,7 @@
       "p": 103.2468,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -1578,9 +1578,43 @@
       "qty": 27,
       "vol": 0.003,
       "p": 102,
-      "rows": 10,
+      "rows": 9,
       "top": 27,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "FPSTb13",
+     "isin": "KZ2P00019169",
+     "currency": "USD",
+     "ytm": 10.5,
+     "ytmKase": 10.5,
+     "price": 99.99,
+     "coupon": 10.5,
+     "couponFreq": "",
+     "maturity": "20.08.2029",
+     "termMonths": 32,
+     "liquidity": {
+      "level": "medium",
+      "trades": 4,
+      "volume": 0.142,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.99
+     },
+     "ask": {
+      "price": 99.99
+     },
+     "asOf": "2026-12-10T12:39:29",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/FPSTb13",
+     "stakan": {
+      "qty": 1,
+      "vol": 0.0,
+      "p": 102,
+      "rows": 14,
+      "top": 1,
+      "t": 1796890075636
      }
     },
     {
@@ -1632,7 +1666,7 @@
       "p": 110,
       "rows": 5,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -1710,41 +1744,7 @@
       "p": 99.99,
       "rows": 4,
       "top": 3385,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "FPSTb13",
-     "isin": "KZ2P00019169",
-     "currency": "USD",
-     "ytm": 10.5,
-     "ytmKase": 10.5,
-     "price": 99.99,
-     "coupon": 10.5,
-     "couponFreq": "",
-     "maturity": "20.08.2029",
-     "termMonths": 32,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.094,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.99
-     },
-     "ask": {
-      "price": 99.99
-     },
-     "asOf": "2026-12-10T11:48:00",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/FPSTb13",
-     "stakan": {
-      "qty": 1,
-      "vol": 0.0,
-      "p": 102,
-      "rows": 14,
-      "top": 1,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -1855,7 +1855,7 @@
       "p": null,
       "rows": 4,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -2017,7 +2017,7 @@
       "p": 102.6299,
       "rows": 4,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2253,29 +2253,33 @@
       "p": null,
       "rows": 4,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
      "ticker": "BERKb25",
      "isin": "KZ2C00020980",
      "currency": "KZT",
-     "ytm": 17.0,
-     "ytmKase": 17.0,
-     "price": 99.9629,
+     "ytm": 16.94,
+     "ytmKase": 16.9,
+     "price": 100.0815,
      "coupon": 17.0,
      "couponFreq": "",
      "maturity": "20.05.2028",
      "termMonths": 17,
      "liquidity": {
-      "level": "low",
-      "trades": 2,
-      "volume": 0.085,
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.131,
       "marketMaker": false
      },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-09T17:28:44",
+     "bid": {
+      "price": 99.9629
+     },
+     "ask": {
+      "price": 100.0815
+     },
+     "asOf": "2026-12-10T12:37:58",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BERKb25"
     },
     {
@@ -2393,6 +2397,40 @@
    },
    "bonds": [
     {
+     "ticker": "MFBLb10",
+     "isin": "KZ2P00016413",
+     "currency": "KZT",
+     "ytm": 23.0,
+     "ytmKase": 22.96,
+     "price": 100.0,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "21.01.2028",
+     "termMonths": 13,
+     "liquidity": {
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.001,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.2
+     },
+     "ask": {
+      "price": 100.0
+     },
+     "asOf": "2026-12-10T12:47:59",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFBLb10",
+     "stakan": {
+      "qty": 0,
+      "vol": 0.0,
+      "p": 102.4,
+      "rows": 20,
+      "top": 0,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "MFBLb11",
      "isin": "KZ2P00019003",
      "currency": "KZT",
@@ -2443,9 +2481,9 @@
       "qty": 0,
       "vol": 0.0,
       "p": 102.15,
-      "rows": 13,
+      "rows": 14,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2519,7 +2557,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2549,7 +2587,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2623,41 +2661,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "MFBLb10",
-     "isin": "KZ2P00016413",
-     "currency": "KZT",
-     "ytm": 23.0,
-     "ytmKase": 22.96,
-     "price": 100.0,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "21.01.2028",
-     "termMonths": 13,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.02
-     },
-     "ask": {
-      "price": 100.0
-     },
-     "asOf": "2026-12-10T12:34:32",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFBLb10",
-     "stakan": {
-      "qty": 0,
-      "vol": 0.0,
-      "p": 102.4,
-      "rows": 20,
-      "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -2772,41 +2776,7 @@
       "p": 101.3999,
       "rows": 16,
       "top": 1228,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "CLSGb13",
-     "isin": "KZ2P00016520",
-     "currency": "KZT",
-     "ytm": 22.26,
-     "ytmKase": 21.79,
-     "price": 101.4,
-     "coupon": 22.5,
-     "couponFreq": "",
-     "maturity": "24.08.2029",
-     "termMonths": 32,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.01,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 101.4
-     },
-     "ask": {
-      "price": 100.5
-     },
-     "asOf": "2026-12-10T12:23:33",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb13",
-     "stakan": {
-      "qty": 32259,
-      "vol": 32.259,
-      "p": 100.5,
-      "rows": 18,
-      "top": 30245,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2834,9 +2804,111 @@
       "qty": 6348,
       "vol": 6.348,
       "p": 100.5,
-      "rows": 9,
+      "rows": 10,
       "top": 4637,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "CLSGb16",
+     "isin": "KZ2P00016751",
+     "currency": "KZT",
+     "ytm": 23.0,
+     "ytmKase": 22.44,
+     "price": 100.993,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "13.05.2029",
+     "termMonths": 29,
+     "liquidity": {
+      "level": "high",
+      "trades": 8,
+      "volume": 0.001,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.9999
+     },
+     "ask": {
+      "price": 100.0
+     },
+     "asOf": "2026-12-10T12:51:18",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb16",
+     "stakan": {
+      "qty": 2319,
+      "vol": 2.319,
+      "p": 100.8999,
+      "rows": 20,
+      "top": 1376,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "CLSGb10",
+     "isin": "KZ2P00016488",
+     "currency": "KZT",
+     "ytm": 22.41,
+     "ytmKase": 22.38,
+     "price": 101.499,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "30.01.2029",
+     "termMonths": 25,
+     "liquidity": {
+      "level": "high",
+      "trades": 5,
+      "volume": 0.028,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 101.499
+     },
+     "ask": {
+      "price": 100.9999
+     },
+     "asOf": "2026-12-10T12:56:18",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb10",
+     "stakan": {
+      "qty": 3728,
+      "vol": 3.728,
+      "p": 101.499,
+      "rows": 20,
+      "top": 2000,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "CLSGb13",
+     "isin": "KZ2P00016520",
+     "currency": "KZT",
+     "ytm": 22.5,
+     "ytmKase": 22.49,
+     "price": 100.0,
+     "coupon": 22.5,
+     "couponFreq": "",
+     "maturity": "24.08.2029",
+     "termMonths": 32,
+     "liquidity": {
+      "level": "high",
+      "trades": 6,
+      "volume": 0.324,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 101.4
+     },
+     "ask": {
+      "price": 100.0
+     },
+     "asOf": "2026-12-10T12:59:26",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb13",
+     "stakan": {
+      "qty": 31930,
+      "vol": 31.93,
+      "p": 101.4,
+      "rows": 17,
+      "top": 30245,
+      "t": 1796890075636
      }
     },
     {
@@ -2853,7 +2925,7 @@
      "liquidity": {
       "level": "high",
       "trades": 5,
-      "volume": 0.01,
+      "volume": 0.016,
       "marketMaker": false
      },
      "bid": {
@@ -2862,7 +2934,7 @@
      "ask": {
       "price": 101.4
      },
-     "asOf": "2026-12-10T12:33:57",
+     "asOf": "2026-12-10T12:40:58",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb15",
      "stakan": {
       "qty": 2901,
@@ -2870,7 +2942,7 @@
       "p": 101.4,
       "rows": 20,
       "top": 1981,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2904,7 +2976,7 @@
       "p": 100,
       "rows": 19,
       "top": 1000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -2938,75 +3010,7 @@
       "p": 101,
       "rows": 20,
       "top": 34954,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "CLSGb16",
-     "isin": "KZ2P00016751",
-     "currency": "KZT",
-     "ytm": 23.0,
-     "ytmKase": 22.44,
-     "price": 100.9998,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "13.05.2029",
-     "termMonths": 29,
-     "liquidity": {
-      "level": "high",
-      "trades": 7,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.9999
-     },
-     "ask": {
-      "price": 100.0
-     },
-     "asOf": "2026-12-10T12:20:19",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb16",
-     "stakan": {
-      "qty": 2249,
-      "vol": 2.249,
-      "p": 100.9998,
-      "rows": 20,
-      "top": 1376,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "CLSGb10",
-     "isin": "KZ2P00016488",
-     "currency": "KZT",
-     "ytm": 22.41,
-     "ytmKase": 22.08,
-     "price": 100.9999,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "30.01.2029",
-     "termMonths": 25,
-     "liquidity": {
-      "level": "medium",
-      "trades": 4,
-      "volume": 0.003,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 101.499
-     },
-     "ask": {
-      "price": 100.9999
-     },
-     "asOf": "2026-12-10T12:34:20",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb10",
-     "stakan": {
-      "qty": 2443,
-      "vol": 2.443,
-      "p": 101.499,
-      "rows": 20,
-      "top": 1000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -3022,8 +3026,8 @@
      "termMonths": 28,
      "liquidity": {
       "level": "high",
-      "trades": 14,
-      "volume": 0.362,
+      "trades": 17,
+      "volume": 0.001,
       "marketMaker": false
      },
      "bid": {
@@ -3032,15 +3036,15 @@
      "ask": {
       "price": 100.0
      },
-     "asOf": "2026-12-10T12:34:19",
+     "asOf": "2026-12-10T12:54:23",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb11",
      "stakan": {
-      "qty": 63905,
-      "vol": 63.905,
+      "qty": 11845,
+      "vol": 11.845,
       "p": 100,
       "rows": 20,
-      "top": 58560,
-      "t": 1796888725618
+      "top": 6500,
+      "t": 1796890075636
      }
     },
     {
@@ -3074,7 +3078,7 @@
       "p": 100.2,
       "rows": 20,
       "top": 532,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -3095,12 +3099,12 @@
       "marketMaker": false
      },
      "bid": {
-      "price": 100.05
+      "price": 101.25
      },
      "ask": {
       "price": 101.3478
      },
-     "asOf": "2026-12-10T12:33:56",
+     "asOf": "2026-12-10T12:38:44",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CLSGb9",
      "stakan": {
       "qty": 841,
@@ -3108,7 +3112,7 @@
       "p": 101.3478,
       "rows": 20,
       "top": 345,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -3388,7 +3392,7 @@
       "p": 103.4999,
       "rows": 6,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -3447,7 +3451,7 @@
      "ask": {
       "price": 98.9998
      },
-     "asOf": "2026-12-10T12:34:42",
+     "asOf": "2026-12-10T12:40:15",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/FIVEb7"
     }
    ]
@@ -3650,7 +3654,7 @@
       "p": 99.9682,
       "rows": 6,
       "top": 10000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -3724,7 +3728,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -3820,7 +3824,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -3953,28 +3957,6 @@
    },
    "bonds": [
     {
-     "ticker": "ASBNb28",
-     "isin": "KZ2C00003473",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": null,
-     "couponFreq": "",
-     "maturity": "",
-     "termMonths": null,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/ASBNb28"
-    },
-    {
      "ticker": "TEBNb16",
      "isin": "KZ000A1AT8V6",
      "currency": "KZT",
@@ -3995,6 +3977,28 @@
      "ask": null,
      "asOf": "2015-04-14T17:00:32",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/TEBNb16"
+    },
+    {
+     "ticker": "ASBNb29",
+     "isin": "KZ2C00003556",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": null,
+     "couponFreq": "",
+     "maturity": "",
+     "termMonths": null,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/ASBNb29"
     },
     {
      "ticker": "TEBNb11",
@@ -4041,8 +4045,8 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/TEBNb17"
     },
     {
-     "ticker": "ASBNb29",
-     "isin": "KZ2C00003556",
+     "ticker": "ASBNb28",
+     "isin": "KZ2C00003473",
      "currency": "KZT",
      "ytm": null,
      "ytmKase": null,
@@ -4060,7 +4064,7 @@
      "bid": null,
      "ask": null,
      "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/ASBNb29"
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/ASBNb28"
     }
    ]
   },
@@ -4224,17 +4228,17 @@
      "ticker": "GLLKb2",
      "isin": "KZ2P00018088",
      "currency": "KZT",
-     "ytm": 22.18,
-     "ytmKase": 22.14,
-     "price": 101.0,
+     "ytm": 69.17,
+     "ytmKase": 69.17,
+     "price": 60.0,
      "coupon": 23.0,
      "couponFreq": "",
      "maturity": "14.05.2028",
      "termMonths": 17,
      "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.051,
+      "level": "high",
+      "trades": 14,
+      "volume": 0.031,
       "marketMaker": false
      },
      "bid": {
@@ -4243,15 +4247,15 @@
      "ask": {
       "price": 101.0
      },
-     "asOf": "2026-12-10T12:28:21",
+     "asOf": "2026-12-10T12:59:55",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/GLLKb2",
      "stakan": {
-      "qty": 0,
-      "vol": 0.0,
-      "p": 102.3832,
+      "qty": 30,
+      "vol": 0.03,
+      "p": 101,
       "rows": 12,
-      "top": 0,
-      "t": 1796888725618
+      "top": 30,
+      "t": 1796890075636
      }
     }
    ]
@@ -4509,7 +4513,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -4561,7 +4565,7 @@
       "p": null,
       "rows": 6,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -4595,7 +4599,7 @@
       "p": 100.6339,
       "rows": 2,
       "top": 4400,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -4625,7 +4629,7 @@
       "p": 100.3469,
       "rows": 4,
       "top": 4400,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -4681,7 +4685,7 @@
       "p": 105.6931,
       "rows": 3,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -4795,40 +4799,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/HCBNb36"
     },
     {
-     "ticker": "HCBNb13",
-     "isin": "KZ2C00011195",
-     "currency": "KZT",
-     "ytm": 16.15,
-     "ytmKase": 17.11,
-     "price": 102.1867,
-     "coupon": 18.15,
-     "couponFreq": "",
-     "maturity": "27.02.2028",
-     "termMonths": 14,
-     "liquidity": {
-      "level": "high",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 102.1867
-     },
-     "ask": {
-      "price": 102.1867
-     },
-     "asOf": "2026-12-10T12:33:56",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/HCBNb13",
-     "stakan": {
-      "qty": 0,
-      "vol": 0.0,
-      "p": 102.1867,
-      "rows": 6,
-      "top": 0,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "HCBNb19",
      "isin": "KZ2C00014124",
      "currency": "KZT",
@@ -4859,7 +4829,7 @@
       "p": 101.6278,
       "rows": 4,
       "top": 4300,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -4905,6 +4875,40 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/HCBNe1"
+    },
+    {
+     "ticker": "HCBNb13",
+     "isin": "KZ2C00011195",
+     "currency": "KZT",
+     "ytm": 16.15,
+     "ytmKase": 16.0,
+     "price": 102.1867,
+     "coupon": 18.15,
+     "couponFreq": "",
+     "maturity": "27.02.2028",
+     "termMonths": 14,
+     "liquidity": {
+      "level": "high",
+      "trades": 1,
+      "volume": 0.183,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 102.1867
+     },
+     "ask": {
+      "price": 102.1867
+     },
+     "asOf": "2026-12-10T12:42:26",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/HCBNb13",
+     "stakan": {
+      "qty": 0,
+      "vol": 0.0,
+      "p": 102.1867,
+      "rows": 6,
+      "top": 0,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "HCBNb24",
@@ -5176,14 +5180,14 @@
       "p": 103.1348,
       "rows": 8,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
      "ticker": "MFKMb11",
      "isin": "KZ2C00018125",
      "currency": "KZT",
-     "ytm": 18.05,
+     "ytm": 18.25,
      "ytmKase": 18.0,
      "price": 103.7654,
      "coupon": 21.0,
@@ -5200,9 +5204,9 @@
       "price": 103.77
      },
      "ask": {
-      "price": 103.7654
+      "price": 103.5
      },
-     "asOf": "2026-12-10T12:22:23",
+     "asOf": "2026-12-10T12:48:31",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFKMb11"
     },
     {
@@ -5254,7 +5258,7 @@
      "ask": {
       "price": 104.835
      },
-     "asOf": "2026-12-10T11:57:19",
+     "asOf": "2026-12-10T12:49:36",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFKMb12"
     },
     {
@@ -5262,16 +5266,16 @@
      "isin": "KZ2C00016426",
      "currency": "KZT",
      "ytm": 19.2,
-     "ytmKase": 19.01,
-     "price": 103.25,
+     "ytmKase": 20.94,
+     "price": 100.1,
      "coupon": 21.0,
      "couponFreq": "",
      "maturity": "12.12.2028",
      "termMonths": 24,
      "liquidity": {
       "level": "high",
-      "trades": 5,
-      "volume": 0.024,
+      "trades": 12,
+      "volume": 0.059,
       "marketMaker": true
      },
      "bid": {
@@ -5280,15 +5284,15 @@
      "ask": {
       "price": 102.999
      },
-     "asOf": "2026-12-10T12:27:58",
+     "asOf": "2026-12-10T12:57:21",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFKMb8",
      "stakan": {
       "qty": 0,
       "vol": 0.0,
       "p": 103.2499,
-      "rows": 15,
+      "rows": 13,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -5608,36 +5612,6 @@
    },
    "bonds": [
     {
-     "ticker": "ONMTb1",
-     "isin": "KZ2P00020456",
-     "currency": "USD",
-     "ytm": 11.0,
-     "ytmKase": 11.0,
-     "price": 99.9993,
-     "coupon": 11.0,
-     "couponFreq": "",
-     "maturity": "27.10.2027",
-     "termMonths": 10,
-     "liquidity": {
-      "level": "low",
-      "trades": 2,
-      "volume": 2.231,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-03T17:01:26",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/ONMTb1",
-     "stakan": {
-      "qty": 1000,
-      "vol": 0.1,
-      "p": 99.999,
-      "rows": 1,
-      "top": 1000,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "ONMTpp2",
      "isin": "KZ2P00016934",
      "currency": "KZT",
@@ -5658,6 +5632,40 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/ONMTpp2"
+    },
+    {
+     "ticker": "ONMTb1",
+     "isin": "KZ2P00020456",
+     "currency": "USD",
+     "ytm": 11.0,
+     "ytmKase": 11.0,
+     "price": 99.999,
+     "coupon": 11.0,
+     "couponFreq": "",
+     "maturity": "27.10.2027",
+     "termMonths": 10,
+     "liquidity": {
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.047,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.999
+     },
+     "ask": {
+      "price": 99.999
+     },
+     "asOf": "2026-12-10T12:46:40",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/ONMTb1",
+     "stakan": {
+      "qty": 999,
+      "vol": 0.1,
+      "p": 99.999,
+      "rows": 1,
+      "top": 999,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "ONMTpp3",
@@ -5787,7 +5795,7 @@
      "liquidity": {
       "level": "high",
       "trades": 6,
-      "volume": 1.429,
+      "volume": 0.091,
       "marketMaker": false
      },
      "bid": {
@@ -5804,7 +5812,7 @@
       "p": 101.768,
       "rows": 14,
       "top": 33499,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -5830,7 +5838,7 @@
      "ask": {
       "price": 100.0
      },
-     "asOf": "2026-12-10T12:31:09",
+     "asOf": "2026-12-10T12:53:18",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/ORBSb7"
     },
     {
@@ -5859,12 +5867,12 @@
      "asOf": "2026-12-09T17:01:25",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/ORBSb6",
      "stakan": {
-      "qty": 2029,
+      "qty": 2031,
       "vol": 0.203,
       "p": 99.9963,
       "rows": 15,
       "top": 2000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -6008,7 +6016,7 @@
       "p": 100,
       "rows": 8,
       "top": 8,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -6063,26 +6071,26 @@
      "ticker": "QBTMb1",
      "isin": "KZ2P00020753",
      "currency": "KZT",
-     "ytm": 22.0,
-     "ytmKase": 21.61,
-     "price": 100.55,
+     "ytm": 22.65,
+     "ytmKase": 22.64,
+     "price": 99.0,
      "coupon": 22.0,
      "couponFreq": "",
      "maturity": "05.11.2028",
      "termMonths": 23,
      "liquidity": {
       "level": "high",
-      "trades": 9,
-      "volume": 0.002,
+      "trades": 11,
+      "volume": 0.1,
       "marketMaker": false
      },
      "bid": {
       "price": 100.5592
      },
      "ask": {
-      "price": 99.9948
+      "price": 99.0
      },
-     "asOf": "2026-12-10T12:22:00",
+     "asOf": "2026-12-10T12:52:12",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/QBTMb1"
     }
    ]
@@ -6109,8 +6117,8 @@
      "termMonths": 15,
      "liquidity": {
       "level": "high",
-      "trades": 7,
-      "volume": 0.129,
+      "trades": 8,
+      "volume": 0.002,
       "marketMaker": true
      },
      "bid": {
@@ -6119,7 +6127,7 @@
      "ask": {
       "price": 103.9
      },
-     "asOf": "2026-12-10T12:33:24",
+     "asOf": "2026-12-10T12:56:39",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KZTCb3"
     }
    ]
@@ -6748,14 +6756,14 @@
      "currency": "KZT",
      "ytm": 23.32,
      "ytmKase": 21.38,
-     "price": 100.8999,
+     "price": 100.0,
      "coupon": 22.0,
      "couponFreq": "",
      "maturity": "24.10.2028",
      "termMonths": 22,
      "liquidity": {
-      "level": "medium",
-      "trades": 2,
+      "level": "high",
+      "trades": 5,
       "volume": 0.006,
       "marketMaker": false
      },
@@ -6765,15 +6773,15 @@
      "ask": {
       "price": 98.0
      },
-     "asOf": "2026-12-10T12:34:20",
+     "asOf": "2026-12-10T12:58:28",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/SMTLb1",
      "stakan": {
-      "qty": 823,
-      "vol": 0.823,
-      "p": 99.9999,
+      "qty": 1530,
+      "vol": 1.53,
+      "p": 99,
       "rows": 20,
-      "top": 309,
-      "t": 1796888725618
+      "top": 734,
+      "t": 1796890075636
      }
     },
     {
@@ -6833,8 +6841,8 @@
      "termMonths": 34,
      "liquidity": {
       "level": "medium",
-      "trades": 2,
-      "volume": 0.063,
+      "trades": 3,
+      "volume": 0.001,
       "marketMaker": false
      },
      "bid": {
@@ -6843,7 +6851,7 @@
      "ask": {
       "price": 100.9924
      },
-     "asOf": "2026-12-10T11:47:49",
+     "asOf": "2026-12-10T12:43:30",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/SMTLb2",
      "stakan": {
       "qty": 19889,
@@ -6851,7 +6859,7 @@
       "p": 100.9924,
       "rows": 11,
       "top": 19889,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -7294,9 +7302,9 @@
       "qty": 0,
       "vol": 0.0,
       "p": 102.55,
-      "rows": 6,
+      "rows": 7,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -8268,6 +8276,32 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BTRKb1"
     },
     {
+     "ticker": "BTRKe2",
+     "isin": "XS3189694345",
+     "currency": "USD",
+     "ytm": 5.89,
+     "ytmKase": 5.9,
+     "price": 95.8,
+     "coupon": 4.65,
+     "couponFreq": "",
+     "maturity": "01.10.2030",
+     "termMonths": 45,
+     "liquidity": {
+      "level": "high",
+      "trades": 1,
+      "volume": 0.908,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 95.8
+     },
+     "ask": {
+      "price": 95.8
+     },
+     "asOf": "2026-12-10T12:52:01",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/BTRKe2"
+    },
+    {
      "ticker": "BTRKb11",
      "isin": "KZ2C00011211",
      "currency": "KZT",
@@ -8468,28 +8502,6 @@
      "ask": null,
      "asOf": "2026-11-11T17:31:29",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BTRKb33"
-    },
-    {
-     "ticker": "BTRKe2",
-     "isin": "XS3189694345",
-     "currency": "USD",
-     "ytm": 5.74,
-     "ytmKase": 5.74,
-     "price": 96.3,
-     "coupon": 4.65,
-     "couponFreq": "",
-     "maturity": "01.10.2030",
-     "termMonths": 45,
-     "liquidity": {
-      "level": "low",
-      "trades": 1,
-      "volume": 44.479,
-      "marketMaker": true
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-11-30T17:31:49",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/BTRKe2"
     },
     {
      "ticker": "BTRKb23",
@@ -9956,6 +9968,50 @@
    "fin": null,
    "bonds": [
     {
+     "ticker": "CCBNb30",
+     "isin": "KZ2C00004158",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": 12.0,
+     "couponFreq": "",
+     "maturity": "05.02.2028",
+     "termMonths": 14,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb30"
+    },
+    {
+     "ticker": "CCBNb40",
+     "isin": "KZ2C00020329",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": null,
+     "couponFreq": "",
+     "maturity": "",
+     "termMonths": null,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb40"
+    },
+    {
      "ticker": "CCBNb43",
      "isin": "KZ2C00020352",
      "currency": "KZT",
@@ -10000,52 +10056,8 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNpp2"
     },
     {
-     "ticker": "CCBNb30",
-     "isin": "KZ2C00004158",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": 12.0,
-     "couponFreq": "",
-     "maturity": "05.02.2028",
-     "termMonths": 14,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb30"
-    },
-    {
-     "ticker": "CCBNb33",
-     "isin": "KZ2C00007714",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": 11.5,
-     "couponFreq": "",
-     "maturity": "09.11.2028",
-     "termMonths": 23,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb33"
-    },
-    {
-     "ticker": "CCBNb40",
-     "isin": "KZ2C00020329",
+     "ticker": "CCBNb42",
+     "isin": "KZ2C00020345",
      "currency": "KZT",
      "ytm": null,
      "ytmKase": null,
@@ -10063,51 +10075,7 @@
      "bid": null,
      "ask": null,
      "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb40"
-    },
-    {
-     "ticker": "CCBNpp4",
-     "isin": "KZ2C00016210",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": 15.85,
-     "couponFreq": "",
-     "maturity": "03.12.2031",
-     "termMonths": 59,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNpp4"
-    },
-    {
-     "ticker": "CCBNb41",
-     "isin": "KZ2C00020337",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": null,
-     "couponFreq": "",
-     "maturity": "",
-     "termMonths": null,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb41"
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb42"
     },
     {
      "ticker": "CCBNpp1",
@@ -10132,6 +10100,28 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNpp1"
     },
     {
+     "ticker": "CCBNb33",
+     "isin": "KZ2C00007714",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": 11.5,
+     "couponFreq": "",
+     "maturity": "09.11.2028",
+     "termMonths": 23,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb33"
+    },
+    {
      "ticker": "CCBNb39",
      "isin": "KZ2C00020261",
      "currency": "KZT",
@@ -10154,8 +10144,8 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb39"
     },
     {
-     "ticker": "CCBNb42",
-     "isin": "KZ2C00020345",
+     "ticker": "CCBNb41",
+     "isin": "KZ2C00020337",
      "currency": "KZT",
      "ytm": null,
      "ytmKase": null,
@@ -10173,7 +10163,7 @@
      "bid": null,
      "ask": null,
      "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb42"
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNb41"
     },
     {
      "ticker": "CCBNpp3",
@@ -10196,6 +10186,28 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNpp3"
+    },
+    {
+     "ticker": "CCBNpp4",
+     "isin": "KZ2C00016210",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": 15.85,
+     "couponFreq": "",
+     "maturity": "03.12.2031",
+     "termMonths": 59,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/CCBNpp4"
     }
    ]
   },
@@ -11457,32 +11469,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KAFIb19"
     },
     {
-     "ticker": "KAFIb12",
-     "isin": "KZ2C00008514",
-     "currency": "KZT",
-     "ytm": 14.59,
-     "ytmKase": 16.3,
-     "price": 101.0756,
-     "coupon": 16.85,
-     "couponFreq": "",
-     "maturity": "28.07.2029",
-     "termMonths": 31,
-     "liquidity": {
-      "level": "high",
-      "trades": 2,
-      "volume": 429.765,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 101.0756
-     },
-     "ask": {
-      "price": 104.9246
-     },
-     "asOf": "2026-12-10T12:27:47",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KAFIb12"
-    },
-    {
      "ticker": "KAFIb23",
      "isin": "KZ2C00017176",
      "currency": "KZT",
@@ -11525,6 +11511,40 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KAFIpp12"
+    },
+    {
+     "ticker": "KAFIb12",
+     "isin": "KZ2C00008514",
+     "currency": "KZT",
+     "ytm": 16.35,
+     "ytmKase": 16.3,
+     "price": 101.0756,
+     "coupon": 16.85,
+     "couponFreq": "",
+     "maturity": "28.07.2029",
+     "termMonths": 31,
+     "liquidity": {
+      "level": "high",
+      "trades": 2,
+      "volume": 429.765,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 101.0757
+     },
+     "ask": {
+      "price": 101.0756
+     },
+     "asOf": "2026-12-10T12:37:45",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KAFIb12",
+     "stakan": {
+      "qty": 0,
+      "vol": 0.0,
+      "p": 104.9246,
+      "rows": 3,
+      "top": 0,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "KAFIb17",
@@ -11762,48 +11782,48 @@
    "fin": null,
    "bonds": [
     {
-     "ticker": "KMGZe14",
-     "isin": "XS1807300105",
-     "currency": "USD",
-     "ytm": 5.87,
-     "ytmKase": 5.87,
-     "price": 98.5,
-     "coupon": 5.375,
+     "ticker": "KMGZpp2",
+     "isin": "KZ2C00009736",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": 0.5,
      "couponFreq": "",
-     "maturity": "24.04.2030",
-     "termMonths": 40,
+     "maturity": "01.04.2033",
+     "termMonths": null,
      "liquidity": {
       "level": "low",
-      "trades": 1,
-      "volume": 74.993,
-      "marketMaker": true
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
      },
      "bid": null,
      "ask": null,
-     "asOf": "2026-11-27T17:32:05",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe14"
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZpp2"
     },
     {
-     "ticker": "KMGZe12",
-     "isin": "XS1595714087",
-     "currency": "USD",
-     "ytm": 6.58,
-     "ytmKase": 6.58,
-     "price": 90.7329,
-     "coupon": 5.75,
+     "ticker": "KMGZpp3",
+     "isin": "KZ2C00010429",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": 0.5,
      "couponFreq": "",
-     "maturity": "19.04.2047",
-     "termMonths": 241,
+     "maturity": "01.10.2033",
+     "termMonths": null,
      "liquidity": {
       "level": "low",
-      "trades": 1,
-      "volume": 229.159,
-      "marketMaker": true
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
      },
      "bid": null,
      "ask": null,
-     "asOf": "2026-10-21T17:31:53",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe12"
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZpp3"
     },
     {
      "ticker": "KMGZpp1",
@@ -11850,6 +11870,28 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe11"
     },
     {
+     "ticker": "KMGZe14",
+     "isin": "XS1807300105",
+     "currency": "USD",
+     "ytm": 5.87,
+     "ytmKase": 5.87,
+     "price": 98.5,
+     "coupon": 5.375,
+     "couponFreq": "",
+     "maturity": "24.04.2030",
+     "termMonths": 40,
+     "liquidity": {
+      "level": "low",
+      "trades": 1,
+      "volume": 74.993,
+      "marketMaker": true
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": "2026-11-27T17:32:05",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe14"
+    },
+    {
      "ticker": "KMGZe16",
      "isin": "XS2242422397",
      "currency": "USD",
@@ -11872,6 +11914,28 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe16"
     },
     {
+     "ticker": "KMGZe12",
+     "isin": "XS1595714087",
+     "currency": "USD",
+     "ytm": 6.58,
+     "ytmKase": 6.58,
+     "price": 90.7329,
+     "coupon": 5.75,
+     "couponFreq": "",
+     "maturity": "19.04.2047",
+     "termMonths": 241,
+     "liquidity": {
+      "level": "low",
+      "trades": 1,
+      "volume": 229.159,
+      "marketMaker": true
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": "2026-10-21T17:31:53",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe12"
+    },
+    {
      "ticker": "KMGZe15",
      "isin": "XS1807299331",
      "currency": "USD",
@@ -11892,50 +11956,6 @@
      "ask": null,
      "asOf": "2026-11-26T17:32:01",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZe15"
-    },
-    {
-     "ticker": "KMGZpp2",
-     "isin": "KZ2C00009736",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": 0.5,
-     "couponFreq": "",
-     "maturity": "01.04.2033",
-     "termMonths": null,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZpp2"
-    },
-    {
-     "ticker": "KMGZpp3",
-     "isin": "KZ2C00010429",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": 0.5,
-     "couponFreq": "",
-     "maturity": "01.10.2033",
-     "termMonths": null,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KMGZpp3"
     }
    ]
   },
@@ -12232,7 +12252,7 @@
       "p": 104.2325,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -12372,7 +12392,7 @@
       "p": 102.5695,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -12442,28 +12462,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BTDVb6"
     },
     {
-     "ticker": "KZIKb39",
-     "isin": "KZ2C00014736",
-     "currency": "KZT",
-     "ytm": 13.0,
-     "ytmKase": 13.0,
-     "price": 113.5096,
-     "coupon": 18.0,
-     "couponFreq": "",
-     "maturity": "24.07.2030",
-     "termMonths": 43,
-     "liquidity": {
-      "level": "low",
-      "trades": 2,
-      "volume": 0.001,
-      "marketMaker": true
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-07T17:31:43",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KZIKb39"
-    },
-    {
      "ticker": "KZIKb46",
      "isin": "KZ2C00015949",
      "currency": "KZT",
@@ -12488,6 +12486,28 @@
      },
      "asOf": "2026-12-09T17:33:08",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/KZIKb46"
+    },
+    {
+     "ticker": "KZIKb39",
+     "isin": "KZ2C00014736",
+     "currency": "KZT",
+     "ytm": 13.0,
+     "ytmKase": 13.0,
+     "price": 113.5096,
+     "coupon": 18.0,
+     "couponFreq": "",
+     "maturity": "24.07.2030",
+     "termMonths": 43,
+     "liquidity": {
+      "level": "low",
+      "trades": 2,
+      "volume": 0.001,
+      "marketMaker": true
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": "2026-12-07T17:31:43",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KZIKb39"
     },
     {
      "ticker": "KZIKb42",
@@ -14407,7 +14427,7 @@
       "p": 101.3825,
       "rows": 9,
       "top": 9,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -14730,7 +14750,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -14966,6 +14986,32 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/LZGRb15"
     },
     {
+     "ticker": "LZGRb16",
+     "isin": "KZ2C00018752",
+     "currency": "KZT",
+     "ytm": 8.58,
+     "ytmKase": 8.61,
+     "price": 109.9,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "18.09.2027",
+     "termMonths": 9,
+     "liquidity": {
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.01,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 110.0
+     },
+     "ask": {
+      "price": 109.9
+     },
+     "asOf": "2026-12-10T12:32:39",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/LZGRb16"
+    },
+    {
      "ticker": "LZGRb20",
      "isin": "KZ2C00018810",
      "currency": "USD",
@@ -14992,7 +15038,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -15048,34 +15094,8 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
-    },
-    {
-     "ticker": "LZGRb16",
-     "isin": "KZ2C00018752",
-     "currency": "KZT",
-     "ytm": 8.58,
-     "ytmKase": 9.79,
-     "price": 109.9,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "18.09.2027",
-     "termMonths": 9,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 110.0
-     },
-     "ask": {
-      "price": 109.9
-     },
-     "asOf": "2026-12-10T12:32:39",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/LZGRb16"
     }
    ]
   },
@@ -15174,7 +15194,7 @@
       "p": 103,
       "rows": 15,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -15252,7 +15272,7 @@
       "p": 102.3999,
       "rows": 20,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -15282,7 +15302,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -15334,7 +15354,7 @@
       "p": null,
       "rows": 7,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -15433,16 +15453,16 @@
      "ticker": "MFLGb22",
      "isin": "KZ2P00015696",
      "currency": "KZT",
-     "ytm": 5.24,
-     "ytmKase": 5.24,
-     "price": 101.99,
+     "ytm": 22.0,
+     "ytmKase": 21.97,
+     "price": 100.0,
      "coupon": 22.0,
      "couponFreq": "",
      "maturity": "23.01.2027",
      "termMonths": 1,
      "liquidity": {
       "level": "medium",
-      "trades": 1,
+      "trades": 2,
       "volume": 0.001,
       "marketMaker": false
      },
@@ -15452,7 +15472,7 @@
      "ask": {
       "price": 100.0
      },
-     "asOf": "2026-12-10T12:13:19",
+     "asOf": "2026-12-10T12:47:36",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFLGb22"
     },
     {
@@ -15604,7 +15624,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -15730,7 +15750,7 @@
       "p": 99.5,
       "rows": 19,
       "top": 2859,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -16094,7 +16114,7 @@
       "p": 99,
       "rows": 5,
       "top": 66073,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -16128,7 +16148,7 @@
       "p": 99.9962,
       "rows": 14,
       "top": 6536,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -16202,6 +16222,74 @@
    },
    "bonds": [
     {
+     "ticker": "MFRFb15",
+     "isin": "KZ2P00012271",
+     "currency": "KZT",
+     "ytm": 21.48,
+     "ytmKase": 21.48,
+     "price": 101.9,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "29.05.2028",
+     "termMonths": 17,
+     "liquidity": {
+      "level": "medium",
+      "trades": 3,
+      "volume": 0.024,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 101.9
+     },
+     "ask": {
+      "price": 101.9
+     },
+     "asOf": "2026-12-10T12:49:03",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb15",
+     "stakan": {
+      "qty": 24884,
+      "vol": 24.884,
+      "p": 101.9,
+      "rows": 20,
+      "top": 24784,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFRFb21",
+     "isin": "KZ2P00014723",
+     "currency": "KZT",
+     "ytm": 22.33,
+     "ytmKase": 22.33,
+     "price": 99.8,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "08.08.2027",
+     "termMonths": 8,
+     "liquidity": {
+      "level": "high",
+      "trades": 5,
+      "volume": 0.086,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.98
+     },
+     "ask": {
+      "price": 99.8
+     },
+     "asOf": "2026-12-10T12:52:56",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb21",
+     "stakan": {
+      "qty": 11027,
+      "vol": 11.027,
+      "p": 99.8,
+      "rows": 20,
+      "top": 5270,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "MFRFb22",
      "isin": "KZ2P00015613",
      "currency": "USD",
@@ -16222,6 +16310,40 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb22"
+    },
+    {
+     "ticker": "MFRFb27",
+     "isin": "KZ2P00016314",
+     "currency": "KZT",
+     "ytm": 22.76,
+     "ytmKase": 22.72,
+     "price": 100.505,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "23.04.2029",
+     "termMonths": 28,
+     "liquidity": {
+      "level": "high",
+      "trades": 28,
+      "volume": 0.048,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 101.8295
+     },
+     "ask": {
+      "price": 100.4502
+     },
+     "asOf": "2026-12-10T12:54:13",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb27",
+     "stakan": {
+      "qty": 3872,
+      "vol": 3.872,
+      "p": 100.505,
+      "rows": 20,
+      "top": 1642,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "MFRFb31",
@@ -16290,6 +16412,40 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFpp1"
     },
     {
+     "ticker": "MFRFb30",
+     "isin": "KZ2P00019151",
+     "currency": "KZT",
+     "ytm": 22.0,
+     "ytmKase": 22.0,
+     "price": 99.9985,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "13.11.2029",
+     "termMonths": 35,
+     "liquidity": {
+      "level": "high",
+      "trades": 6,
+      "volume": 0.508,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.9985
+     },
+     "ask": {
+      "price": 99.99
+     },
+     "asOf": "2026-12-10T12:49:37",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb30",
+     "stakan": {
+      "qty": 272209,
+      "vol": 272.209,
+      "p": 99.9985,
+      "rows": 20,
+      "top": 269734,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "MFRFb38",
      "isin": "KZ2P00021330",
      "currency": "KZT",
@@ -16312,45 +16468,11 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb38"
     },
     {
-     "ticker": "MFRFb15",
-     "isin": "KZ2P00012271",
-     "currency": "KZT",
-     "ytm": 21.48,
-     "ytmKase": 21.48,
-     "price": 101.9,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "29.05.2028",
-     "termMonths": 17,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.004,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 101.9
-     },
-     "ask": {
-      "price": 101.9
-     },
-     "asOf": "2026-12-10T12:18:59",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb15",
-     "stakan": {
-      "qty": 25385,
-      "vol": 25.385,
-      "p": 101.9,
-      "rows": 20,
-      "top": 25285,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFRFb16",
      "isin": "KZ2P00013063",
      "currency": "KZT",
-     "ytm": 21.55,
-     "ytmKase": 21.55,
+     "ytm": 26.47,
+     "ytmKase": 26.5,
      "price": 94.0001,
      "coupon": 21.0,
      "couponFreq": "",
@@ -16359,7 +16481,7 @@
      "liquidity": {
       "level": "medium",
       "trades": 4,
-      "volume": 0.002,
+      "volume": 0.001,
       "marketMaker": false
      },
      "bid": {
@@ -16368,42 +16490,8 @@
      "ask": {
       "price": 94.0
      },
-     "asOf": "2026-12-10T12:33:45",
+     "asOf": "2026-12-10T12:53:39",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb16"
-    },
-    {
-     "ticker": "MFRFb27",
-     "isin": "KZ2P00016314",
-     "currency": "KZT",
-     "ytm": 22.68,
-     "ytmKase": 22.56,
-     "price": 100.8,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "23.04.2029",
-     "termMonths": 28,
-     "liquidity": {
-      "level": "high",
-      "trades": 19,
-      "volume": 0.002,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 101.8295
-     },
-     "ask": {
-      "price": 100.6
-     },
-     "asOf": "2026-12-10T12:32:39",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb27",
-     "stakan": {
-      "qty": 3617,
-      "vol": 3.617,
-      "p": 100.8,
-      "rows": 20,
-      "top": 1642,
-      "t": 1796888725618
-     }
     },
     {
      "ticker": "MFRFb28",
@@ -16484,41 +16572,7 @@
       "p": 101.848,
       "rows": 20,
       "top": 363,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "MFRFb19",
-     "isin": "KZ2P00014004",
-     "currency": "KZT",
-     "ytm": 22.99,
-     "ytmKase": 23.0,
-     "price": 98.3,
-     "coupon": 21.0,
-     "couponFreq": "",
-     "maturity": "26.06.2028",
-     "termMonths": 18,
-     "liquidity": {
-      "level": "high",
-      "trades": 9,
-      "volume": 0.128,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 98.6966
-     },
-     "ask": {
-      "price": 97.4165
-     },
-     "asOf": "2026-12-10T12:30:30",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb19",
-     "stakan": {
-      "qty": 85281,
-      "vol": 85.281,
-      "p": 98.3,
-      "rows": 20,
-      "top": 55129,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -16566,40 +16620,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb23"
     },
     {
-     "ticker": "MFRFb24",
-     "isin": "KZ2P00015845",
-     "currency": "KZT",
-     "ytm": 22.46,
-     "ytmKase": 22.44,
-     "price": 99.0,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "24.10.2028",
-     "termMonths": 22,
-     "liquidity": {
-      "level": "high",
-      "trades": 29,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.8988
-     },
-     "ask": {
-      "price": 100.83
-     },
-     "asOf": "2026-12-10T12:30:57",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb24",
-     "stakan": {
-      "qty": 22460,
-      "vol": 22.46,
-      "p": 100.8395,
-      "rows": 20,
-      "top": 18000,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFRFb25",
      "isin": "KZ2P00016173",
      "currency": "KZT",
@@ -16630,41 +16650,7 @@
       "p": 101.2,
       "rows": 15,
       "top": 17125,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "MFRFb30",
-     "isin": "KZ2P00019151",
-     "currency": "KZT",
-     "ytm": 22.0,
-     "ytmKase": 22.0,
-     "price": 99.9985,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "13.11.2029",
-     "termMonths": 35,
-     "liquidity": {
-      "level": "medium",
-      "trades": 2,
-      "volume": 0.152,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.9985
-     },
-     "ask": {
-      "price": 99.9985
-     },
-     "asOf": "2026-12-10T12:33:46",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb30",
-     "stakan": {
-      "qty": 272709,
-      "vol": 272.709,
-      "p": 99.9985,
-      "rows": 20,
-      "top": 270234,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -16712,20 +16698,46 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb36"
     },
     {
+     "ticker": "MFRFb9",
+     "isin": "KZ2P00010366",
+     "currency": "KZT",
+     "ytm": 24.78,
+     "ytmKase": 24.78,
+     "price": 99.9999,
+     "coupon": 25.0,
+     "couponFreq": "",
+     "maturity": "14.12.2026",
+     "termMonths": 0,
+     "liquidity": {
+      "level": "high",
+      "trades": 13,
+      "volume": 0.001,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.0
+     },
+     "ask": {
+      "price": 98.9
+     },
+     "asOf": "2026-12-10T12:41:41",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb9"
+    },
+    {
      "ticker": "MFRFb13",
      "isin": "KZ2P00011398",
      "currency": "KZT",
-     "ytm": 22.56,
-     "ytmKase": 22.56,
-     "price": 97.0012,
+     "ytm": 22.47,
+     "ytmKase": 22.47,
+     "price": 99.75,
      "coupon": 22.0,
      "couponFreq": "",
      "maturity": "05.07.2027",
      "termMonths": 7,
      "liquidity": {
       "level": "high",
-      "trades": 15,
-      "volume": 0.001,
+      "trades": 18,
+      "volume": 0.039,
       "marketMaker": false
      },
      "bid": {
@@ -16734,49 +16746,49 @@
      "ask": {
       "price": 97.001
      },
-     "asOf": "2026-12-10T12:31:21",
+     "asOf": "2026-12-10T12:57:10",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb13",
      "stakan": {
-      "qty": 2559,
-      "vol": 2.559,
+      "qty": 2799,
+      "vol": 2.799,
       "p": 99.75,
       "rows": 20,
       "top": 1704,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
-     "ticker": "MFRFb26",
-     "isin": "KZ2P00016306",
+     "ticker": "MFRFb24",
+     "isin": "KZ2P00015845",
      "currency": "KZT",
-     "ytm": 22.71,
-     "ytmKase": 22.71,
-     "price": 102.9999,
+     "ytm": 23.66,
+     "ytmKase": 23.13,
+     "price": 99.8,
      "coupon": 23.0,
      "couponFreq": "",
-     "maturity": "11.02.2029",
-     "termMonths": 26,
+     "maturity": "24.10.2028",
+     "termMonths": 22,
      "liquidity": {
       "level": "high",
-      "trades": 18,
-      "volume": 0.054,
+      "trades": 34,
+      "volume": 0.01,
       "marketMaker": false
      },
      "bid": {
-      "price": 103.0
+      "price": 100.8988
      },
      "ask": {
-      "price": 100.5
+      "price": 99.0
      },
-     "asOf": "2026-12-10T12:32:38",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb26",
+     "asOf": "2026-12-10T12:59:54",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb24",
      "stakan": {
-      "qty": 0,
-      "vol": 0.0,
-      "p": 103,
-      "rows": 19,
-      "top": 0,
-      "t": 1796888725618
+      "qty": 21970,
+      "vol": 21.97,
+      "p": 100.42,
+      "rows": 20,
+      "top": 18000,
+      "t": 1796890075636
      }
     },
     {
@@ -16802,40 +16814,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb32"
     },
     {
-     "ticker": "MFRFb21",
-     "isin": "KZ2P00014723",
-     "currency": "KZT",
-     "ytm": 22.03,
-     "ytmKase": 22.03,
-     "price": 99.98,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "08.08.2027",
-     "termMonths": 8,
-     "liquidity": {
-      "level": "medium",
-      "trades": 2,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.98
-     },
-     "ask": {
-      "price": 99.98
-     },
-     "asOf": "2026-12-10T12:20:30",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb21",
-     "stakan": {
-      "qty": 11030,
-      "vol": 11.03,
-      "p": 99.98,
-      "rows": 20,
-      "top": 5270,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFRFpp2",
      "isin": "KZ2P00018021",
      "currency": "USD",
@@ -16858,6 +16836,74 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFpp2"
     },
     {
+     "ticker": "MFRFb19",
+     "isin": "KZ2P00014004",
+     "currency": "KZT",
+     "ytm": 22.99,
+     "ytmKase": 22.23,
+     "price": 98.4,
+     "coupon": 21.0,
+     "couponFreq": "",
+     "maturity": "26.06.2028",
+     "termMonths": 18,
+     "liquidity": {
+      "level": "high",
+      "trades": 15,
+      "volume": 0.002,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.0
+     },
+     "ask": {
+      "price": 97.4165
+     },
+     "asOf": "2026-12-10T12:59:56",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb19",
+     "stakan": {
+      "qty": 88620,
+      "vol": 88.62,
+      "p": 98.4,
+      "rows": 20,
+      "top": 53549,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFRFb26",
+     "isin": "KZ2P00016306",
+     "currency": "KZT",
+     "ytm": 22.71,
+     "ytmKase": 21.26,
+     "price": 103.0,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "11.02.2029",
+     "termMonths": 26,
+     "liquidity": {
+      "level": "high",
+      "trades": 19,
+      "volume": 0.051,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 103.0026
+     },
+     "ask": {
+      "price": 100.5
+     },
+     "asOf": "2026-12-10T12:58:27",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb26",
+     "stakan": {
+      "qty": 0,
+      "vol": 0.0,
+      "p": 103,
+      "rows": 19,
+      "top": 0,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "MFRFb34",
      "isin": "KZ2P00021298",
      "currency": "KZT",
@@ -16878,32 +16924,6 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb34"
-    },
-    {
-     "ticker": "MFRFb9",
-     "isin": "KZ2P00010366",
-     "currency": "KZT",
-     "ytm": 24.78,
-     "ytmKase": 24.78,
-     "price": 99.9999,
-     "coupon": 25.0,
-     "couponFreq": "",
-     "maturity": "14.12.2026",
-     "termMonths": 0,
-     "liquidity": {
-      "level": "high",
-      "trades": 13,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.0
-     },
-     "ask": {
-      "price": 98.9
-     },
-     "asOf": "2026-12-10T12:30:43",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFRFb9"
     }
    ]
   },
@@ -17009,6 +17029,40 @@
    },
    "bonds": [
     {
+     "ticker": "MFSCb10",
+     "isin": "KZ2P00018302",
+     "currency": "KZT",
+     "ytm": 21.01,
+     "ytmKase": 21.0,
+     "price": 99.99,
+     "coupon": 21.0,
+     "couponFreq": "",
+     "maturity": "30.06.2028",
+     "termMonths": 18,
+     "liquidity": {
+      "level": "high",
+      "trades": 9,
+      "volume": 0.001,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.0
+     },
+     "ask": {
+      "price": 99.99
+     },
+     "asOf": "2026-12-10T12:40:58",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb10",
+     "stakan": {
+      "qty": 184029,
+      "vol": 184.029,
+      "p": 99.99,
+      "rows": 9,
+      "top": 183548,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "MFSCb7",
      "isin": "KZ2P00015738",
      "currency": "USD",
@@ -17029,6 +17083,32 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb7"
+    },
+    {
+     "ticker": "MFSCb8",
+     "isin": "KZ2P00015712",
+     "currency": "KZT",
+     "ytm": 21.49,
+     "ytmKase": 21.49,
+     "price": 100.0,
+     "coupon": 21.5,
+     "couponFreq": "",
+     "maturity": "26.05.2027",
+     "termMonths": 5,
+     "liquidity": {
+      "level": "medium",
+      "trades": 3,
+      "volume": 0.252,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.0
+     },
+     "ask": {
+      "price": 90.01
+     },
+     "asOf": "2026-12-10T12:45:56",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb8"
     },
     {
      "ticker": "MFSCb11",
@@ -17123,7 +17203,7 @@
       "p": null,
       "rows": 10,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17147,32 +17227,6 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb16"
-    },
-    {
-     "ticker": "MFSCb8",
-     "isin": "KZ2P00015712",
-     "currency": "KZT",
-     "ytm": 45.75,
-     "ytmKase": 45.93,
-     "price": 90.01,
-     "coupon": 21.5,
-     "couponFreq": "",
-     "maturity": "26.05.2027",
-     "termMonths": 5,
-     "liquidity": {
-      "level": "medium",
-      "trades": 2,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.0
-     },
-     "ask": {
-      "price": 90.01
-     },
-     "asOf": "2026-12-10T12:33:56",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb8"
     },
     {
      "ticker": "MFSCb13",
@@ -17223,7 +17277,7 @@
       "p": null,
       "rows": 6,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17273,40 +17327,6 @@
      "ask": null,
      "asOf": "2026-11-17T17:01:25",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb6"
-    },
-    {
-     "ticker": "MFSCb10",
-     "isin": "KZ2P00018302",
-     "currency": "KZT",
-     "ytm": 21.01,
-     "ytmKase": 21.0,
-     "price": 99.99,
-     "coupon": 21.0,
-     "couponFreq": "",
-     "maturity": "30.06.2028",
-     "termMonths": 18,
-     "liquidity": {
-      "level": "high",
-      "trades": 7,
-      "volume": 0.005,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.0
-     },
-     "ask": {
-      "price": 99.99
-     },
-     "asOf": "2026-12-10T12:31:22",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSCb10",
-     "stakan": {
-      "qty": 184029,
-      "vol": 184.029,
-      "p": 99.99,
-      "rows": 9,
-      "top": 183548,
-      "t": 1796888725618
-     }
     },
     {
      "ticker": "MFSCb17",
@@ -17405,7 +17425,7 @@
       "p": 100.882,
       "rows": 2,
       "top": 9,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17457,7 +17477,7 @@
       "p": 100.5,
       "rows": 3,
       "top": 10,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17486,12 +17506,12 @@
      "asOf": "2026-12-09T17:01:07",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFTSb8",
      "stakan": {
-      "qty": 2062,
-      "vol": 2.062,
-      "p": 101.9,
+      "qty": 4062,
+      "vol": 4.062,
+      "p": 101.8,
       "rows": 20,
-      "top": 473,
-      "t": 1796888725618
+      "top": 2000,
+      "t": 1796890075636
      }
     },
     {
@@ -17523,9 +17543,9 @@
       "qty": 0,
       "vol": 0.0,
       "p": 102.5,
-      "rows": 14,
+      "rows": 15,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17671,12 +17691,12 @@
       "marketMaker": false
      },
      "bid": {
-      "price": 95.13
+      "price": 95.5
      },
      "ask": {
       "price": 95.1288
      },
-     "asOf": "2026-12-10T12:30:43",
+     "asOf": "2026-12-10T12:40:58",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFCFb2"
     }
    ]
@@ -17791,7 +17811,7 @@
       "p": 99.9969,
       "rows": 2,
       "top": 4495,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17825,7 +17845,7 @@
       "p": 101.52,
       "rows": 8,
       "top": 4500,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17929,7 +17949,7 @@
       "p": 99.9236,
       "rows": 12,
       "top": 2221,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -17959,7 +17979,7 @@
       "p": 99.81,
       "rows": 2,
       "top": 200,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -18218,7 +18238,15 @@
      "bid": null,
      "ask": null,
      "asOf": "2026-06-03T17:00:47",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFKTb5"
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFKTb5",
+     "stakan": {
+      "qty": 0,
+      "vol": 0.0,
+      "p": null,
+      "rows": 1,
+      "top": 0,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "MFKTb4",
@@ -18247,7 +18275,7 @@
       "p": 98.4799,
       "rows": 10,
       "top": 71218,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -18277,7 +18305,7 @@
       "p": 99,
       "rows": 10,
       "top": 19902,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -18634,7 +18662,7 @@
       "p": 99.5,
       "rows": 9,
       "top": 3274,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -18658,40 +18686,6 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFDFb6"
-    },
-    {
-     "ticker": "MFDFb4",
-     "isin": "KZ2P00015985",
-     "currency": "KZT",
-     "ytm": 22.99,
-     "ytmKase": 23.0,
-     "price": 98.4462,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "17.11.2028",
-     "termMonths": 23,
-     "liquidity": {
-      "level": "high",
-      "trades": 18,
-      "volume": 0.399,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.9963
-     },
-     "ask": {
-      "price": 98.4462
-     },
-     "asOf": "2026-12-10T12:29:25",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFDFb4",
-     "stakan": {
-      "qty": 4000,
-      "vol": 4.0,
-      "p": 99.9997,
-      "rows": 20,
-      "top": 4000,
-      "t": 1796888725618
-     }
     },
     {
      "ticker": "MFDFb5",
@@ -18750,7 +18744,41 @@
       "p": 99.9,
       "rows": 6,
       "top": 5000,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFDFb4",
+     "isin": "KZ2P00015985",
+     "currency": "KZT",
+     "ytm": 22.99,
+     "ytmKase": 23.0,
+     "price": 98.4462,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "17.11.2028",
+     "termMonths": 23,
+     "liquidity": {
+      "level": "high",
+      "trades": 18,
+      "volume": 0.399,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.9963
+     },
+     "ask": {
+      "price": 98.4462
+     },
+     "asOf": "2026-12-10T12:54:02",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFDFb4",
+     "stakan": {
+      "qty": 14000,
+      "vol": 14.0,
+      "p": 98.4462,
+      "rows": 20,
+      "top": 10000,
+      "t": 1796890075636
      }
     }
    ]
@@ -19067,7 +19095,7 @@
       "p": 100,
       "rows": 4,
       "top": 44263,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19101,7 +19129,7 @@
       "p": 100,
       "rows": 2,
       "top": 199975,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -19153,40 +19181,6 @@
    },
    "bonds": [
     {
-     "ticker": "MFMOb32",
-     "isin": "KZ2P00014590",
-     "currency": "USD",
-     "ytm": 11.23,
-     "ytmKase": 11.22,
-     "price": 99.8499,
-     "coupon": 11.0,
-     "couponFreq": "",
-     "maturity": "20.08.2027",
-     "termMonths": 8,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.047,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.8533
-     },
-     "ask": {
-      "price": 99.8499
-     },
-     "asOf": "2026-12-10T12:04:28",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb32",
-     "stakan": {
-      "qty": 320,
-      "vol": 0.032,
-      "p": 99.8499,
-      "rows": 11,
-      "top": 170,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFMOb36",
      "isin": "KZ2P00016694",
      "currency": "USD",
@@ -19207,40 +19201,6 @@
      "ask": null,
      "asOf": "2026-04-10T17:00:57",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb36"
-    },
-    {
-     "ticker": "MFMOb38",
-     "isin": "KZ2P00016868",
-     "currency": "KZT",
-     "ytm": 23.01,
-     "ytmKase": 23.0,
-     "price": 99.9899,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "03.11.2028",
-     "termMonths": 22,
-     "liquidity": {
-      "level": "high",
-      "trades": 8,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.0
-     },
-     "ask": {
-      "price": 99.9899
-     },
-     "asOf": "2026-12-10T12:19:14",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb38",
-     "stakan": {
-      "qty": 697397,
-      "vol": 697.397,
-      "p": 99.99,
-      "rows": 12,
-      "top": 697197,
-      "t": 1796888725618
-     }
     },
     {
      "ticker": "MFMOb39",
@@ -19317,7 +19277,7 @@
       "p": 99.99,
       "rows": 7,
       "top": 157568,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19347,7 +19307,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19377,7 +19337,7 @@
       "p": null,
       "rows": 4,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19433,7 +19393,7 @@
       "p": 99.999,
       "rows": 2,
       "top": 17135,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19467,7 +19427,7 @@
       "p": 100.5,
       "rows": 11,
       "top": 957,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19497,7 +19457,41 @@
       "p": 99,
       "rows": 15,
       "top": 33400,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFMOb29",
+     "isin": "KZ2P00014459",
+     "currency": "KZT",
+     "ytm": 22.67,
+     "ytmKase": 22.28,
+     "price": 99.79,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "06.10.2027",
+     "termMonths": 10,
+     "liquidity": {
+      "level": "high",
+      "trades": 11,
+      "volume": 0.002,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.849
+     },
+     "ask": {
+      "price": 99.5
+     },
+     "asOf": "2026-12-10T13:00:11",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb29",
+     "stakan": {
+      "qty": 70548,
+      "vol": 70.548,
+      "p": 99.79,
+      "rows": 18,
+      "top": 32579,
+      "t": 1796890075636
      }
     },
     {
@@ -19531,7 +19525,75 @@
       "p": 99.9,
       "rows": 18,
       "top": 455,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFMOb32",
+     "isin": "KZ2P00014590",
+     "currency": "USD",
+     "ytm": 11.23,
+     "ytmKase": 11.22,
+     "price": 99.8499,
+     "coupon": 11.0,
+     "couponFreq": "",
+     "maturity": "20.08.2027",
+     "termMonths": 8,
+     "liquidity": {
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.047,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.8533
+     },
+     "ask": {
+      "price": 99.8499
+     },
+     "asOf": "2026-12-10T12:04:28",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb32",
+     "stakan": {
+      "qty": 320,
+      "vol": 0.032,
+      "p": 99.8499,
+      "rows": 11,
+      "top": 170,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFMOb40",
+     "isin": "KZ2P00016785",
+     "currency": "USD",
+     "ytm": 12.44,
+     "ytmKase": 12.43,
+     "price": 98.0,
+     "coupon": 11.0,
+     "couponFreq": "",
+     "maturity": "24.06.2028",
+     "termMonths": 18,
+     "liquidity": {
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.092,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 98.0
+     },
+     "ask": {
+      "price": 98.0
+     },
+     "asOf": "2026-12-10T12:37:46",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb40",
+     "stakan": {
+      "qty": 4160,
+      "vol": 0.416,
+      "p": 98,
+      "rows": 8,
+      "top": 3220,
+      "t": 1796890075636
      }
     },
     {
@@ -19561,7 +19623,7 @@
       "p": 99.99,
       "rows": 2,
       "top": 1119999,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19587,32 +19649,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb55"
     },
     {
-     "ticker": "MFMOb23",
-     "isin": "KZ2P00013154",
-     "currency": "KZT",
-     "ytm": 23.23,
-     "ytmKase": 22.97,
-     "price": 99.6007,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "16.05.2027",
-     "termMonths": 5,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.6007
-     },
-     "ask": {
-      "price": 99.5
-     },
-     "asOf": "2026-12-10T12:03:43",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb23"
-    },
-    {
      "ticker": "MFMOb53",
      "isin": "KZ2P00020647",
      "currency": "KZT",
@@ -19633,6 +19669,32 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb53"
+    },
+    {
+     "ticker": "MFMOb23",
+     "isin": "KZ2P00013154",
+     "currency": "KZT",
+     "ytm": 23.23,
+     "ytmKase": 23.22,
+     "price": 99.5,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "16.05.2027",
+     "termMonths": 5,
+     "liquidity": {
+      "level": "medium",
+      "trades": 2,
+      "volume": 0.1,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.6007
+     },
+     "ask": {
+      "price": 99.5
+     },
+     "asOf": "2026-12-10T12:44:35",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb23"
     },
     {
      "ticker": "MFMOb27",
@@ -19661,7 +19723,7 @@
       "p": 100.1,
       "rows": 2,
       "top": 223,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19695,7 +19757,7 @@
       "p": 120.7127,
       "rows": 6,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19723,40 +19785,6 @@
      },
      "asOf": "2026-12-08T17:01:20",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb33"
-    },
-    {
-     "ticker": "MFMOb37",
-     "isin": "KZ2P00016850",
-     "currency": "KZT",
-     "ytm": 21.69,
-     "ytmKase": 21.68,
-     "price": 101.7999,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "27.07.2028",
-     "termMonths": 19,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 101.7999
-     },
-     "ask": {
-      "price": 101.7999
-     },
-     "asOf": "2026-12-10T12:34:20",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb37",
-     "stakan": {
-      "qty": 12970,
-      "vol": 12.97,
-      "p": 101.7999,
-      "rows": 16,
-      "top": 10000,
-      "t": 1796888725618
-     }
     },
     {
      "ticker": "MFMOb35",
@@ -19807,7 +19835,41 @@
       "p": null,
       "rows": 5,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFMOb38",
+     "isin": "KZ2P00016868",
+     "currency": "KZT",
+     "ytm": 23.01,
+     "ytmKase": 23.0,
+     "price": 99.9899,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "03.11.2028",
+     "termMonths": 22,
+     "liquidity": {
+      "level": "high",
+      "trades": 10,
+      "volume": 0.039,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.0
+     },
+     "ask": {
+      "price": 99.9899
+     },
+     "asOf": "2026-12-10T12:57:10",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb38",
+     "stakan": {
+      "qty": 699897,
+      "vol": 699.897,
+      "p": 99.9899,
+      "rows": 13,
+      "top": 697197,
+      "t": 1796890075636
      }
     },
     {
@@ -19885,7 +19947,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -19935,70 +19997,6 @@
      },
      "asOf": "2026-12-09T17:01:17",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb28"
-    },
-    {
-     "ticker": "MFMOb29",
-     "isin": "KZ2P00014459",
-     "currency": "KZT",
-     "ytm": 22.67,
-     "ytmKase": 22.28,
-     "price": 99.79,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "06.10.2027",
-     "termMonths": 10,
-     "liquidity": {
-      "level": "high",
-      "trades": 10,
-      "volume": 0.006,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.849
-     },
-     "ask": {
-      "price": 99.5
-     },
-     "asOf": "2026-12-10T12:25:56",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb29",
-     "stakan": {
-      "qty": 70554,
-      "vol": 70.554,
-      "p": 99.79,
-      "rows": 18,
-      "top": 32579,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "MFMOb40",
-     "isin": "KZ2P00016785",
-     "currency": "USD",
-     "ytm": 12.43,
-     "ytmKase": 12.43,
-     "price": 98.0,
-     "coupon": 11.0,
-     "couponFreq": "",
-     "maturity": "24.06.2028",
-     "termMonths": 18,
-     "liquidity": {
-      "level": "low",
-      "trades": 2,
-      "volume": 0.456,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-09T17:01:18",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb40",
-     "stakan": {
-      "qty": 4160,
-      "vol": 0.416,
-      "p": 98,
-      "rows": 8,
-      "top": 3220,
-      "t": 1796888725618
-     }
     },
     {
      "ticker": "MFMOb47",
@@ -20066,12 +20064,46 @@
      "asOf": "2026-12-09T17:01:17",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb34",
      "stakan": {
-      "qty": 926,
-      "vol": 0.093,
+      "qty": 937,
+      "vol": 0.094,
       "p": 100,
       "rows": 20,
-      "top": 830,
-      "t": 1796888725618
+      "top": 841,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFMOb37",
+     "isin": "KZ2P00016850",
+     "currency": "KZT",
+     "ytm": 22.27,
+     "ytmKase": 22.26,
+     "price": 101.0,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "27.07.2028",
+     "termMonths": 19,
+     "liquidity": {
+      "level": "medium",
+      "trades": 2,
+      "volume": 0.02,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 101.7999
+     },
+     "ask": {
+      "price": 101.0
+     },
+     "asOf": "2026-12-10T12:45:35",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFMOb37",
+     "stakan": {
+      "qty": 13259,
+      "vol": 13.259,
+      "p": 101.7,
+      "rows": 17,
+      "top": 10000,
+      "t": 1796890075636
      }
     },
     {
@@ -20101,7 +20133,7 @@
       "p": 99.999,
       "rows": 7,
       "top": 24778,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -20183,7 +20215,7 @@
       "p": 104.351,
       "rows": 9,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -20261,7 +20293,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -20387,7 +20419,7 @@
       "p": 99.9997,
       "rows": 20,
       "top": 4497,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -20416,12 +20448,12 @@
      "asOf": "2026-12-09T17:01:02",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb26",
      "stakan": {
-      "qty": 15575,
-      "vol": 15.575,
+      "qty": 15570,
+      "vol": 15.57,
       "p": 98.5,
       "rows": 20,
       "top": 4700,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -20449,58 +20481,6 @@
      },
      "asOf": "2026-12-09T17:01:19",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb19"
-    },
-    {
-     "ticker": "MFOKb20",
-     "isin": "KZ2C00010916",
-     "currency": "KZT",
-     "ytm": 24.01,
-     "ytmKase": 22.0,
-     "price": 98.1178,
-     "coupon": 19.0,
-     "couponFreq": "",
-     "maturity": "15.08.2027",
-     "termMonths": 8,
-     "liquidity": {
-      "level": "high",
-      "trades": 32,
-      "volume": 0.001,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 98.2995
-     },
-     "ask": {
-      "price": 96.8869
-     },
-     "asOf": "2026-12-10T12:32:05",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb20"
-    },
-    {
-     "ticker": "MFOKb21",
-     "isin": "KZ2C00011906",
-     "currency": "KZT",
-     "ytm": 24.19,
-     "ytmKase": 23.46,
-     "price": 95.6,
-     "coupon": 19.0,
-     "couponFreq": "",
-     "maturity": "28.01.2028",
-     "termMonths": 13,
-     "liquidity": {
-      "level": "high",
-      "trades": 8,
-      "volume": 0.01,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 95.6
-     },
-     "ask": {
-      "price": 94.8866
-     },
-     "asOf": "2026-12-10T12:30:56",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb21"
     },
     {
      "ticker": "MFOKb25",
@@ -20533,41 +20513,7 @@
       "p": 98.5,
       "rows": 20,
       "top": 5797,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "MFOKb35",
-     "isin": "KZ2C00018240",
-     "currency": "KZT",
-     "ytm": 23.36,
-     "ytmKase": 23.36,
-     "price": 100.3,
-     "coupon": 24.0,
-     "couponFreq": "",
-     "maturity": "10.06.2027",
-     "termMonths": 6,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.3
-     },
-     "ask": {
-      "price": 100.3
-     },
-     "asOf": "2026-12-10T12:30:33",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb35",
-     "stakan": {
-      "qty": 7924,
-      "vol": 7.924,
-      "p": 100.9773,
-      "rows": 20,
-      "top": 4405,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -20591,6 +20537,32 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb17"
+    },
+    {
+     "ticker": "MFOKb21",
+     "isin": "KZ2C00011906",
+     "currency": "KZT",
+     "ytm": 24.19,
+     "ytmKase": 23.46,
+     "price": 95.6,
+     "coupon": 19.0,
+     "couponFreq": "",
+     "maturity": "28.01.2028",
+     "termMonths": 13,
+     "liquidity": {
+      "level": "high",
+      "trades": 9,
+      "volume": 0.221,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 95.6
+     },
+     "ask": {
+      "price": 94.8866
+     },
+     "asOf": "2026-12-10T12:54:24",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb21"
     },
     {
      "ticker": "MFOKb36",
@@ -20641,64 +20613,64 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb27"
     },
     {
-     "ticker": "MFOKb38",
-     "isin": "KZ2C00021020",
+     "ticker": "MFOKb28",
+     "isin": "KZ2C00015394",
      "currency": "KZT",
-     "ytm": 23.01,
-     "ytmKase": 23.0,
-     "price": 99.9958,
+     "ytm": 23.31,
+     "ytmKase": 23.62,
+     "price": 99.0,
      "coupon": 23.0,
      "couponFreq": "",
-     "maturity": "20.05.2027",
-     "termMonths": 5,
-     "liquidity": {
-      "level": "medium",
-      "trades": 3,
-      "volume": 0.016,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.996
-     },
-     "ask": {
-      "price": 99.9958
-     },
-     "asOf": "2026-12-10T12:34:31",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb38"
-    },
-    {
-     "ticker": "MFOKb39",
-     "isin": "KZ2C00021046",
-     "currency": "KZT",
-     "ytm": 24.51,
-     "ytmKase": 24.0,
-     "price": 99.9956,
-     "coupon": 24.0,
-     "couponFreq": "",
-     "maturity": "20.11.2027",
-     "termMonths": 11,
+     "maturity": "24.12.2028",
+     "termMonths": 24,
      "liquidity": {
       "level": "high",
-      "trades": 37,
-      "volume": 0.002,
-      "marketMaker": false
+      "trades": 42,
+      "volume": 0.095,
+      "marketMaker": true
      },
      "bid": {
       "price": 100.0
      },
      "ask": {
-      "price": 99.5777
+      "price": 99.5
      },
-     "asOf": "2026-12-10T12:31:33",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb39",
+     "asOf": "2026-12-10T12:54:36",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb28",
      "stakan": {
-      "qty": 279872,
-      "vol": 279.872,
-      "p": 99.9956,
-      "rows": 16,
-      "top": 277848,
-      "t": 1796888725618
+      "qty": 21710,
+      "vol": 21.71,
+      "p": 99.8499,
+      "rows": 20,
+      "top": 9418,
+      "t": 1796890075636
      }
+    },
+    {
+     "ticker": "MFOKb20",
+     "isin": "KZ2C00010916",
+     "currency": "KZT",
+     "ytm": 24.01,
+     "ytmKase": 23.98,
+     "price": 96.9,
+     "coupon": 19.0,
+     "couponFreq": "",
+     "maturity": "15.08.2027",
+     "termMonths": 8,
+     "liquidity": {
+      "level": "high",
+      "trades": 37,
+      "volume": 0.511,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 98.2995
+     },
+     "ask": {
+      "price": 96.8869
+     },
+     "asOf": "2026-12-10T12:55:56",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb20"
     },
     {
      "ticker": "MFOKb33",
@@ -20721,6 +20693,74 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb33"
+    },
+    {
+     "ticker": "MFOKb35",
+     "isin": "KZ2C00018240",
+     "currency": "KZT",
+     "ytm": 23.36,
+     "ytmKase": 21.92,
+     "price": 100.9773,
+     "coupon": 24.0,
+     "couponFreq": "",
+     "maturity": "10.06.2027",
+     "termMonths": 6,
+     "liquidity": {
+      "level": "medium",
+      "trades": 3,
+      "volume": 0.01,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.9773
+     },
+     "ask": {
+      "price": 100.3
+     },
+     "asOf": "2026-12-10T12:47:47",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb35",
+     "stakan": {
+      "qty": 7904,
+      "vol": 7.904,
+      "p": 100.9773,
+      "rows": 20,
+      "top": 4405,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFOKb39",
+     "isin": "KZ2C00021046",
+     "currency": "KZT",
+     "ytm": 24.51,
+     "ytmKase": 24.0,
+     "price": 99.9956,
+     "coupon": 24.0,
+     "couponFreq": "",
+     "maturity": "20.11.2027",
+     "termMonths": 11,
+     "liquidity": {
+      "level": "high",
+      "trades": 43,
+      "volume": 0.507,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.0
+     },
+     "ask": {
+      "price": 99.5777
+     },
+     "asOf": "2026-12-10T12:58:06",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb39",
+     "stakan": {
+      "qty": 278954,
+      "vol": 278.954,
+      "p": 99.9956,
+      "rows": 17,
+      "top": 276930,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "MFOKb29",
@@ -20767,40 +20807,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb23"
     },
     {
-     "ticker": "MFOKb28",
-     "isin": "KZ2C00015394",
-     "currency": "KZT",
-     "ytm": 23.31,
-     "ytmKase": 24.5,
-     "price": 99.9989,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "24.12.2028",
-     "termMonths": 24,
-     "liquidity": {
-      "level": "high",
-      "trades": 37,
-      "volume": 0.463,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 100.0
-     },
-     "ask": {
-      "price": 99.5
-     },
-     "asOf": "2026-12-10T12:34:57",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb28",
-     "stakan": {
-      "qty": 19625,
-      "vol": 19.625,
-      "p": 99.85,
-      "rows": 20,
-      "top": 9418,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFOKb30",
      "isin": "KZ2C00015568",
      "currency": "KZT",
@@ -20831,7 +20837,7 @@
       "p": 99.999,
       "rows": 20,
       "top": 13330,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -20865,7 +20871,7 @@
       "p": 99.9998,
       "rows": 19,
       "top": 20000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -20891,7 +20897,7 @@
      "ask": {
       "price": 78.4513
      },
-     "asOf": "2026-12-10T12:34:31",
+     "asOf": "2026-12-10T12:50:33",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb37"
     },
     {
@@ -20915,6 +20921,32 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb32"
+    },
+    {
+     "ticker": "MFOKb38",
+     "isin": "KZ2C00021020",
+     "currency": "KZT",
+     "ytm": 23.01,
+     "ytmKase": 23.0,
+     "price": 99.9959,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "20.05.2027",
+     "termMonths": 5,
+     "liquidity": {
+      "level": "high",
+      "trades": 5,
+      "volume": 0.099,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.996
+     },
+     "ask": {
+      "price": 99.9958
+     },
+     "asOf": "2026-12-10T12:44:36",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFOKb38"
     }
    ]
   },
@@ -21061,39 +21093,7 @@
       "p": 102,
       "rows": 8,
       "top": 7,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "MFSFb3",
-     "isin": "KZ2P00015647",
-     "currency": "KZT",
-     "ytm": 22.0,
-     "ytmKase": 22.0,
-     "price": 100.0,
-     "coupon": 22.0,
-     "couponFreq": "",
-     "maturity": "03.04.2029",
-     "termMonths": 27,
-     "liquidity": {
-      "level": "medium",
-      "trades": 4,
-      "volume": 0.002,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": {
-      "price": 100.0
-     },
-     "asOf": "2026-12-10T11:42:20",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb3",
-     "stakan": {
-      "qty": 476,
-      "vol": 0.476,
-      "p": 100,
-      "rows": 1,
-      "top": 476,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -21123,7 +21123,7 @@
       "p": null,
       "rows": 3,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -21215,36 +21215,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb9"
     },
     {
-     "ticker": "MFSFb13",
-     "isin": "KZ2P00018906",
-     "currency": "USD",
-     "ytm": 11.66,
-     "ytmKase": 11.66,
-     "price": 100.23,
-     "coupon": 12.0,
-     "couponFreq": "",
-     "maturity": "18.08.2027",
-     "termMonths": 8,
-     "liquidity": {
-      "level": "low",
-      "trades": 1,
-      "volume": 0.046,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-04T17:01:34",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb13",
-     "stakan": {
-      "qty": 53,
-      "vol": 0.005,
-      "p": 100.23,
-      "rows": 2,
-      "top": 53,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFSFb16",
      "isin": "KZ2P00018971",
      "currency": "KZT",
@@ -21315,7 +21285,71 @@
       "p": 99.99,
       "rows": 3,
       "top": 627885,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFSFb13",
+     "isin": "KZ2P00018906",
+     "currency": "USD",
+     "ytm": 11.66,
+     "ytmKase": 11.66,
+     "price": 100.23,
+     "coupon": 12.0,
+     "couponFreq": "",
+     "maturity": "18.08.2027",
+     "termMonths": 8,
+     "liquidity": {
+      "level": "low",
+      "trades": 1,
+      "volume": 0.046,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": "2026-12-04T17:01:34",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb13",
+     "stakan": {
+      "qty": 53,
+      "vol": 0.005,
+      "p": 100.23,
+      "rows": 2,
+      "top": 53,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "MFSFb3",
+     "isin": "KZ2P00015647",
+     "currency": "KZT",
+     "ytm": 22.0,
+     "ytmKase": 22.0,
+     "price": 100.0,
+     "coupon": 22.0,
+     "couponFreq": "",
+     "maturity": "03.04.2029",
+     "termMonths": 27,
+     "liquidity": {
+      "level": "medium",
+      "trades": 4,
+      "volume": 0.002,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 84.0
+     },
+     "ask": {
+      "price": 100.0
+     },
+     "asOf": "2026-12-10T12:46:44",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb3",
+     "stakan": {
+      "qty": 476,
+      "vol": 0.476,
+      "p": 100,
+      "rows": 2,
+      "top": 476,
+      "t": 1796890075636
      }
     },
     {
@@ -21345,34 +21379,8 @@
       "p": null,
       "rows": 6,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
-    },
-    {
-     "ticker": "MFSFb7",
-     "isin": "KZ2P00016256",
-     "currency": "KZT",
-     "ytm": 63.87,
-     "ytmKase": 63.94,
-     "price": 99.0,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "19.12.2026",
-     "termMonths": 0,
-     "liquidity": {
-      "level": "medium",
-      "trades": 3,
-      "volume": 0.5,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.0
-     },
-     "ask": {
-      "price": 99.0
-     },
-     "asOf": "2026-12-10T12:31:54",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb7"
     },
     {
      "ticker": "MFSFb15",
@@ -21397,28 +21405,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb15"
     },
     {
-     "ticker": "MFSFb8",
-     "isin": "KZ2P00016272",
-     "currency": "USD",
-     "ytm": 11.99,
-     "ytmKase": 11.99,
-     "price": 100.0,
-     "coupon": 12.0,
-     "couponFreq": "",
-     "maturity": "12.01.2027",
-     "termMonths": 1,
-     "liquidity": {
-      "level": "low",
-      "trades": 1,
-      "volume": 0.046,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-02T17:01:30",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb8"
-    },
-    {
      "ticker": "MFSFb24",
      "isin": "KZ2P00020613",
      "currency": "KZT",
@@ -21439,6 +21425,28 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb24"
+    },
+    {
+     "ticker": "MFSFb8",
+     "isin": "KZ2P00016272",
+     "currency": "USD",
+     "ytm": 11.99,
+     "ytmKase": 11.99,
+     "price": 100.0,
+     "coupon": 12.0,
+     "couponFreq": "",
+     "maturity": "12.01.2027",
+     "termMonths": 1,
+     "liquidity": {
+      "level": "low",
+      "trades": 1,
+      "volume": 0.046,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": "2026-12-02T17:01:30",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb8"
     },
     {
      "ticker": "MFSFb14",
@@ -21489,7 +21497,7 @@
       "p": 99.999,
       "rows": 1,
       "top": 16041,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -21523,8 +21531,34 @@
       "p": 105,
       "rows": 7,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
+    },
+    {
+     "ticker": "MFSFb7",
+     "isin": "KZ2P00016256",
+     "currency": "KZT",
+     "ytm": 63.87,
+     "ytmKase": 63.94,
+     "price": 99.0,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "19.12.2026",
+     "termMonths": 0,
+     "liquidity": {
+      "level": "medium",
+      "trades": 4,
+      "volume": 0.999,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.0
+     },
+     "ask": {
+      "price": 99.0
+     },
+     "asOf": "2026-12-10T12:43:30",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFSFb7"
     },
     {
      "ticker": "MFSFb11",
@@ -21575,7 +21609,7 @@
       "p": 100.05,
       "rows": 10,
       "top": 30,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -21693,40 +21727,6 @@
    },
    "bonds": [
     {
-     "ticker": "MFAFb14",
-     "isin": "KZ2P00018344",
-     "currency": "KZT",
-     "ytm": 21.36,
-     "ytmKase": 21.37,
-     "price": 100.99,
-     "coupon": 23.0,
-     "couponFreq": "",
-     "maturity": "06.08.2027",
-     "termMonths": 8,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.01,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 100.99
-     },
-     "ask": {
-      "price": 100.99
-     },
-     "asOf": "2026-12-10T12:33:12",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFAFb14",
-     "stakan": {
-      "qty": 82,
-      "vol": 0.082,
-      "p": 100.99,
-      "rows": 11,
-      "top": 62,
-      "t": 1796888725618
-     }
-    },
-    {
      "ticker": "MFAFb19",
      "isin": "KZ2P00020845",
      "currency": "KZT",
@@ -21757,7 +21757,7 @@
       "p": 99.9956,
       "rows": 2,
       "top": 20000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -21809,7 +21809,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -21857,6 +21857,40 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MFAFb20"
     },
     {
+     "ticker": "MFAFb14",
+     "isin": "KZ2P00018344",
+     "currency": "KZT",
+     "ytm": 21.36,
+     "ytmKase": 21.37,
+     "price": 100.99,
+     "coupon": 23.0,
+     "couponFreq": "",
+     "maturity": "06.08.2027",
+     "termMonths": 8,
+     "liquidity": {
+      "level": "medium",
+      "trades": 1,
+      "volume": 0.01,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 100.99
+     },
+     "ask": {
+      "price": 100.99
+     },
+     "asOf": "2026-12-10T12:53:06",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/MFAFb14",
+     "stakan": {
+      "qty": 82,
+      "vol": 0.082,
+      "p": 100.99,
+      "rows": 11,
+      "top": 62,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "MFAFb18",
      "isin": "KZ2P00019573",
      "currency": "USD",
@@ -21883,7 +21917,7 @@
       "p": 99.9989,
       "rows": 3,
       "top": 300,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -21913,7 +21947,7 @@
       "p": null,
       "rows": 4,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -22255,6 +22289,84 @@
    },
    "bonds": [
     {
+     "ticker": "HSBKb24",
+     "isin": "KZ2C00020303",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": null,
+     "couponFreq": "",
+     "maturity": "29.12.2026",
+     "termMonths": 1,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/HSBKb24"
+    },
+    {
+     "ticker": "HSBKb22",
+     "isin": "KZ2C00012482",
+     "currency": "KZT",
+     "ytm": 14.62,
+     "ytmKase": 14.62,
+     "price": 101.75,
+     "coupon": 1.25,
+     "couponFreq": "",
+     "maturity": "03.12.2027",
+     "termMonths": 12,
+     "liquidity": {
+      "level": "high",
+      "trades": 4,
+      "volume": 0.05,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 101.7519
+     },
+     "ask": {
+      "price": 101.0
+     },
+     "asOf": "2026-12-10T12:54:59",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/HSBKb22",
+     "stakan": {
+      "qty": 4312,
+      "vol": 4.312,
+      "p": 101.75,
+      "rows": 5,
+      "top": 4265,
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "KKGBb12",
+     "isin": "KZ2C00003358",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": null,
+     "couponFreq": "",
+     "maturity": "",
+     "termMonths": null,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/KKGBb12"
+    },
+    {
      "ticker": "HSBKb21",
      "isin": "KZ2C00011468",
      "currency": "KZT",
@@ -22297,84 +22409,6 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/HSBKb25"
-    },
-    {
-     "ticker": "HSBKb24",
-     "isin": "KZ2C00020303",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": null,
-     "couponFreq": "",
-     "maturity": "29.12.2026",
-     "termMonths": 1,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/HSBKb24"
-    },
-    {
-     "ticker": "HSBKb22",
-     "isin": "KZ2C00012482",
-     "currency": "KZT",
-     "ytm": 14.62,
-     "ytmKase": 14.62,
-     "price": 101.7519,
-     "coupon": 1.25,
-     "couponFreq": "",
-     "maturity": "03.12.2027",
-     "termMonths": 12,
-     "liquidity": {
-      "level": "high",
-      "trades": 2,
-      "volume": 0.094,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 101.7519
-     },
-     "ask": {
-      "price": 101.0
-     },
-     "asOf": "2026-12-10T12:25:11",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/HSBKb22",
-     "stakan": {
-      "qty": 20,
-      "vol": 0.02,
-      "p": 101.782,
-      "rows": 4,
-      "top": 20,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "KKGBb12",
-     "isin": "KZ2C00003358",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": null,
-     "couponFreq": "",
-     "maturity": "",
-     "termMonths": null,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/KKGBb12"
     }
    ]
   },
@@ -22451,7 +22485,7 @@
       "p": 98.3842,
       "rows": 2,
       "top": 12,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -23083,58 +23117,6 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb9"
     },
     {
-     "ticker": "JSBNb4",
-     "isin": "KZ2C00011757",
-     "currency": "KZT",
-     "ytm": 13.55,
-     "ytmKase": 13.5,
-     "price": 104.2067,
-     "coupon": 15.25,
-     "couponFreq": "",
-     "maturity": "13.12.2029",
-     "termMonths": 36,
-     "liquidity": {
-      "level": "high",
-      "trades": 1,
-      "volume": 0.012,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 104.21
-     },
-     "ask": {
-      "price": 104.2067
-     },
-     "asOf": "2026-12-09T17:32:51",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb4"
-    },
-    {
-     "ticker": "JSBNb5",
-     "isin": "KZ2C00013662",
-     "currency": "KZT",
-     "ytm": 13.6,
-     "ytmKase": 13.5,
-     "price": 107.8612,
-     "coupon": 16.5,
-     "couponFreq": "",
-     "maturity": "24.04.2030",
-     "termMonths": 40,
-     "liquidity": {
-      "level": "high",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 107.88
-     },
-     "ask": {
-      "price": 107.8612
-     },
-     "asOf": "2026-12-09T17:32:52",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb5"
-    },
-    {
      "ticker": "JSBNb2",
      "isin": "KZ2C00011658",
      "currency": "KZT",
@@ -23297,6 +23279,32 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb3"
     },
     {
+     "ticker": "JSBNb5",
+     "isin": "KZ2C00013662",
+     "currency": "KZT",
+     "ytm": 13.6,
+     "ytmKase": 13.97,
+     "price": 107.8612,
+     "coupon": 16.5,
+     "couponFreq": "",
+     "maturity": "24.04.2030",
+     "termMonths": 40,
+     "liquidity": {
+      "level": "high",
+      "trades": 1,
+      "volume": 0.001,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 107.88
+     },
+     "ask": {
+      "price": 107.8612
+     },
+     "asOf": "2026-12-09T17:32:52",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb5"
+    },
+    {
      "ticker": "JSBNb11",
      "isin": "KZ2C00016830",
      "currency": "KZT",
@@ -23323,7 +23331,7 @@
       "p": 107.8628,
       "rows": 4,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -23417,6 +23425,32 @@
      "ask": null,
      "asOf": null,
      "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb15"
+    },
+    {
+     "ticker": "JSBNb4",
+     "isin": "KZ2C00011757",
+     "currency": "KZT",
+     "ytm": 14.43,
+     "ytmKase": 14.4,
+     "price": 102.0,
+     "coupon": 15.25,
+     "couponFreq": "",
+     "maturity": "13.12.2029",
+     "termMonths": 36,
+     "liquidity": {
+      "level": "high",
+      "trades": 1,
+      "volume": 0.009,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 104.2
+     },
+     "ask": {
+      "price": 102.0
+     },
+     "asOf": "2026-12-10T12:48:42",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/JSBNb4"
     },
     {
      "ticker": "JSBNb7",
@@ -23692,28 +23726,6 @@
    "fin": null,
    "bonds": [
     {
-     "ticker": "SKKZb29",
-     "isin": "KZ2C00015451",
-     "currency": "KZT",
-     "ytm": null,
-     "ytmKase": null,
-     "price": null,
-     "coupon": 3.5,
-     "couponFreq": "",
-     "maturity": "12.09.2040",
-     "termMonths": 163,
-     "liquidity": {
-      "level": "low",
-      "trades": null,
-      "volume": null,
-      "marketMaker": false
-     },
-     "bid": null,
-     "ask": null,
-     "asOf": null,
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/SKKZb29"
-    },
-    {
      "ticker": "SKKZb30",
      "isin": "KZ2C00016368",
      "currency": "KZT",
@@ -23778,6 +23790,28 @@
      "ask": null,
      "asOf": "2026-10-08T17:01:21",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/SKKZb34"
+    },
+    {
+     "ticker": "SKKZb29",
+     "isin": "KZ2C00015451",
+     "currency": "KZT",
+     "ytm": null,
+     "ytmKase": null,
+     "price": null,
+     "coupon": 3.5,
+     "couponFreq": "",
+     "maturity": "12.09.2040",
+     "termMonths": 163,
+     "liquidity": {
+      "level": "low",
+      "trades": null,
+      "volume": null,
+      "marketMaker": false
+     },
+     "bid": null,
+     "ask": null,
+     "asOf": null,
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/SKKZb29"
     },
     {
      "ticker": "SKKZb28",
@@ -24173,7 +24207,7 @@
       "p": null,
       "rows": 3,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -24361,7 +24395,7 @@
       "p": 100,
       "rows": 5,
       "top": 6,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -24459,9 +24493,9 @@
       "qty": 4656,
       "vol": 4.656,
       "p": 101.5074,
-      "rows": 5,
+      "rows": 6,
       "top": 4400,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -24495,7 +24529,7 @@
       "p": 101.2521,
       "rows": 2,
       "top": 50000,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -24610,7 +24644,41 @@
       "p": 102.4979,
       "rows": 19,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "SCLBb3",
+     "isin": "KZ2P00017577",
+     "currency": "USD",
+     "ytm": 11.0,
+     "ytmKase": 11.0,
+     "price": 99.9907,
+     "coupon": 11.0,
+     "couponFreq": "",
+     "maturity": "21.07.2029",
+     "termMonths": 31,
+     "liquidity": {
+      "level": "medium",
+      "trades": 3,
+      "volume": 0.095,
+      "marketMaker": false
+     },
+     "bid": {
+      "price": 99.9907
+     },
+     "ask": {
+      "price": 99.9907
+     },
+     "asOf": "2026-12-10T12:56:56",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/SCLBb3",
+     "stakan": {
+      "qty": 87465,
+      "vol": 8.746,
+      "p": 99.9907,
+      "rows": 11,
+      "top": 87461,
+      "t": 1796890075636
      }
     },
     {
@@ -24644,41 +24712,7 @@
       "p": null,
       "rows": 9,
       "top": 0,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "SCLBb3",
-     "isin": "KZ2P00017577",
-     "currency": "USD",
-     "ytm": 11.0,
-     "ytmKase": 11.0,
-     "price": 99.9907,
-     "coupon": 11.0,
-     "couponFreq": "",
-     "maturity": "21.07.2029",
-     "termMonths": 31,
-     "liquidity": {
-      "level": "medium",
-      "trades": 1,
-      "volume": 0.141,
-      "marketMaker": false
-     },
-     "bid": {
-      "price": 99.9907
-     },
-     "ask": {
-      "price": 99.9907
-     },
-     "asOf": "2026-12-10T12:33:00",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/SCLBb3",
-     "stakan": {
-      "qty": 87468,
-      "vol": 8.747,
-      "p": 99.9907,
-      "rows": 11,
-      "top": 87464,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -24958,7 +24992,7 @@
       "p": 99.75,
       "rows": 20,
       "top": 293,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -24967,20 +25001,24 @@
      "currency": "KZT",
      "ytm": 12.81,
      "ytmKase": 12.81,
-     "price": 106.0,
+     "price": 95.0,
      "coupon": 20.0,
      "couponFreq": "",
      "maturity": "02.11.2027",
      "termMonths": 11,
      "liquidity": {
-      "level": "low",
-      "trades": 4,
+      "level": "medium",
+      "trades": 1,
       "volume": 0.001,
       "marketMaker": false
      },
-     "bid": null,
-     "ask": null,
-     "asOf": "2026-12-08T17:01:13",
+     "bid": {
+      "price": 95.0
+     },
+     "ask": {
+      "price": 110.0
+     },
+     "asOf": "2026-12-10T12:59:43",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/TSSPb8"
     }
    ]
@@ -25124,7 +25162,7 @@
       "p": 102.2094,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -25223,12 +25261,12 @@
      "asOf": "2026-12-10T12:11:22",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/MRDNb1",
      "stakan": {
-      "qty": 1795,
-      "vol": 0.179,
+      "qty": 1850,
+      "vol": 0.185,
       "p": 98.5,
       "rows": 12,
       "top": 870,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -25293,7 +25331,7 @@
      "liquidity": {
       "level": "high",
       "trades": 6,
-      "volume": 0.153,
+      "volume": 0.001,
       "marketMaker": false
      },
      "bid": {
@@ -25302,7 +25340,7 @@
      "ask": {
       "price": 98.2537
      },
-     "asOf": "2026-12-10T12:34:08",
+     "asOf": "2026-12-10T12:54:12",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/UZPAb1",
      "stakan": {
       "qty": 500,
@@ -25310,7 +25348,7 @@
       "p": 102,
       "rows": 17,
       "top": 500,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -25634,7 +25672,7 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -26302,6 +26340,40 @@
    },
    "bonds": [
     {
+     "ticker": "BIGDb6",
+     "isin": "KZ2D00015328",
+     "currency": "KZT",
+     "ytm": 18.72,
+     "ytmKase": 20.32,
+     "price": 100.0,
+     "coupon": 20.5,
+     "couponFreq": "",
+     "maturity": "18.09.2027",
+     "termMonths": 9,
+     "liquidity": {
+      "level": "high",
+      "trades": 2,
+      "volume": 0.005,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 101.2684
+     },
+     "ask": {
+      "price": 101.2683
+     },
+     "asOf": "2026-12-10T12:57:11",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb6",
+     "stakan": {
+      "qty": 4527,
+      "vol": 4.527,
+      "p": 101.2683,
+      "rows": 6,
+      "top": 4248,
+      "t": 1796890075636
+     }
+    },
+    {
      "ticker": "BIGDb9",
      "isin": "KZ2D00015351",
      "currency": "KZT",
@@ -26349,12 +26421,12 @@
      "asOf": "2026-12-09T17:01:12",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb13",
      "stakan": {
-      "qty": 0,
-      "vol": 0.0,
-      "p": 102.95,
-      "rows": 2,
-      "top": 0,
-      "t": 1796888725618
+      "qty": 6,
+      "vol": 0.001,
+      "p": 99.9835,
+      "rows": 3,
+      "top": 6,
+      "t": 1796890075636
      }
     },
     {
@@ -26380,42 +26452,8 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb15"
     },
     {
-     "ticker": "BIGDb6",
-     "isin": "KZ2D00015328",
-     "currency": "KZT",
-     "ytm": 18.72,
-     "ytmKase": 18.5,
-     "price": 101.2684,
-     "coupon": 20.5,
-     "couponFreq": "",
-     "maturity": "18.09.2027",
-     "termMonths": 9,
-     "liquidity": {
-      "level": "high",
-      "trades": 1,
-      "volume": 0.002,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 101.2684
-     },
-     "ask": {
-      "price": 101.2684
-     },
-     "asOf": "2026-12-10T12:34:31",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb6",
-     "stakan": {
-      "qty": 4522,
-      "vol": 4.522,
-      "p": 101.2684,
-      "rows": 6,
-      "top": 4248,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "BIGDb8",
-     "isin": "KZ2D00015344",
+     "ticker": "BIGDb7",
+     "isin": "KZ2D00015336",
      "currency": "KZT",
      "ytm": 17.11,
      "ytmKase": 17.0,
@@ -26426,18 +26464,18 @@
      "termMonths": 17,
      "liquidity": {
       "level": "high",
-      "trades": 1,
-      "volume": 0.001,
+      "trades": 6,
+      "volume": 0.017,
       "marketMaker": true
      },
      "bid": {
       "price": 103.6735
      },
      "ask": {
-      "price": 103.6735
+      "price": 103.6734
      },
-     "asOf": "2026-12-10T12:32:06",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb8"
+     "asOf": "2026-12-10T12:54:47",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb7"
     },
     {
      "ticker": "BIGDb3",
@@ -26466,38 +26504,30 @@
      "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb3"
     },
     {
-     "ticker": "BIGDb11",
-     "isin": "KZ2D00015419",
+     "ticker": "BIGDb8",
+     "isin": "KZ2D00015344",
      "currency": "KZT",
-     "ytm": 19.06,
-     "ytmKase": 17.54,
-     "price": 102.999,
+     "ytm": 17.11,
+     "ytmKase": 17.0,
+     "price": 103.6735,
      "coupon": 20.0,
      "couponFreq": "",
      "maturity": "21.05.2028",
      "termMonths": 17,
      "liquidity": {
       "level": "high",
-      "trades": 2,
+      "trades": 1,
       "volume": 0.001,
       "marketMaker": true
      },
      "bid": {
-      "price": 101.1776
+      "price": 103.6735
      },
      "ask": {
-      "price": 101.1776
+      "price": 103.6735
      },
-     "asOf": "2026-12-09T17:00:51",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb11",
-     "stakan": {
-      "qty": 0,
-      "vol": 0.0,
-      "p": 102.999,
-      "rows": 8,
-      "top": 0,
-      "t": 1796888725618
-     }
+     "asOf": "2026-12-10T12:32:06",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb8"
     },
     {
      "ticker": "BIGDb12",
@@ -26530,7 +26560,41 @@
       "p": 100.5525,
       "rows": 5,
       "top": 1000,
-      "t": 1796888725618
+      "t": 1796890075636
+     }
+    },
+    {
+     "ticker": "BIGDb5",
+     "isin": "KZ2D00012861",
+     "currency": "KZT",
+     "ytm": 19.5,
+     "ytmKase": 17.07,
+     "price": 100.9996,
+     "coupon": 19.5,
+     "couponFreq": "",
+     "maturity": "29.05.2027",
+     "termMonths": 6,
+     "liquidity": {
+      "level": "high",
+      "trades": 3,
+      "volume": 0.005,
+      "marketMaker": true
+     },
+     "bid": {
+      "price": 100.4
+     },
+     "ask": {
+      "price": 100.0
+     },
+     "asOf": "2026-12-10T12:53:39",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb5",
+     "stakan": {
+      "qty": 7663,
+      "vol": 7.663,
+      "p": 100.9996,
+      "rows": 15,
+      "top": 4300,
+      "t": 1796890075636
      }
     },
     {
@@ -26560,7 +26624,7 @@
       "p": 102.0022,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -26612,68 +26676,42 @@
       "p": null,
       "rows": 1,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
-     "ticker": "BIGDb5",
-     "isin": "KZ2D00012861",
+     "ticker": "BIGDb11",
+     "isin": "KZ2D00015419",
      "currency": "KZT",
-     "ytm": 19.5,
-     "ytmKase": 18.5,
-     "price": 100.3885,
-     "coupon": 19.5,
-     "couponFreq": "",
-     "maturity": "29.05.2027",
-     "termMonths": 6,
-     "liquidity": {
-      "level": "high",
-      "trades": 1,
-      "volume": 0.001,
-      "marketMaker": true
-     },
-     "bid": {
-      "price": 100.4
-     },
-     "ask": {
-      "price": 100.0
-     },
-     "asOf": "2026-12-10T12:25:45",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb5",
-     "stakan": {
-      "qty": 7665,
-      "vol": 7.665,
-      "p": 100.9996,
-      "rows": 15,
-      "top": 4300,
-      "t": 1796888725618
-     }
-    },
-    {
-     "ticker": "BIGDb7",
-     "isin": "KZ2D00015336",
-     "currency": "KZT",
-     "ytm": 17.11,
-     "ytmKase": 17.0,
-     "price": 103.6735,
+     "ytm": 17.63,
+     "ytmKase": 19.47,
+     "price": 100.6,
      "coupon": 20.0,
      "couponFreq": "",
      "maturity": "21.05.2028",
      "termMonths": 17,
      "liquidity": {
       "level": "high",
-      "trades": 5,
-      "volume": 0.002,
+      "trades": 1,
+      "volume": 0.005,
       "marketMaker": true
      },
      "bid": {
-      "price": 103.6735
+      "price": 101.0
      },
      "ask": {
-      "price": 103.6734
+      "price": 102.999
      },
-     "asOf": "2026-12-10T12:33:13",
-     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb7"
+     "asOf": "2026-12-10T12:58:06",
+     "kaseUrl": "https://kase.kz/ru/investors/bonds/BIGDb11",
+     "stakan": {
+      "qty": 0,
+      "vol": 0.0,
+      "p": 102.999,
+      "rows": 9,
+      "top": 0,
+      "t": 1796890075636
+     }
     },
     {
      "ticker": "BIGDb14",
@@ -26726,12 +26764,12 @@
       "marketMaker": false
      },
      "bid": {
-      "price": 80.11
+      "price": 84.0
      },
      "ask": {
       "price": 80.1
      },
-     "asOf": "2026-12-10T12:11:45",
+     "asOf": "2026-12-10T12:55:11",
      "kaseUrl": "https://kase.kz/ru/investors/bonds/JETGe1"
     },
     {
@@ -26761,7 +26799,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     },
     {
@@ -26865,7 +26903,7 @@
       "p": 101.5,
       "rows": 20,
       "top": 210,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
@@ -26943,7 +26981,7 @@
       "p": null,
       "rows": 2,
       "top": 0,
-      "t": 1796888725618
+      "t": 1796890075636
      }
     }
    ]
